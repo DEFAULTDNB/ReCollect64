@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>𝗥𝗲𝗖𝗼𝗹𝗹𝗲𝗰𝘁𝟲𝟰 𝗕𝗹𝗼𝗴: 𝗡𝗲𝘄𝘀 / 𝗥𝗲𝘃𝗶𝗲𝘄𝘀 / 𝗜𝗻𝗳𝗼𝗿𝗺𝗮𝘁𝗶𝗼𝗻 / 𝗠𝗲𝗺𝗼𝗿𝗶𝗲𝘀 / 𝗖𝗼𝗹𝗹𝗲𝗰𝘁𝗶𝗼𝗻𝘀</title>
+			<meta charset="UTF-8">
+			<link rel="preconnect" href="https://fonts.googleapis.com">
+			<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+			<link href="https://fonts.googleapis.com/css2?family=Homenaje&display=swap" rel="stylesheet">
+			<!--link href="Config/webfonts/Homenaje-Regular.ttf" rel="stylesheet"-->
+			<link rel="stylesheet" href="Config/Blog.css">
+			<link rel="shortcut icon" href="Blog/Icons/favicon.ico" type="image/x-icon">
+			<link rel="icon" href="Blog/Icons/favicon.ico" type="image/x-icon">
+			<link rel="apple-touch-icon" href="Blog/Icons/icon.png" />
+			<link href="Config/all.css" rel="stylesheet" />
+			<!--script type="text/javascript" async src="https://kit.fontawesome.com/2655e13631.js" crossorigin="anonymous"></script-->
+			<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+			<meta name="viewport" content="width=device-width, initial-scale=1">
+			<base target="_blank">
+			<script src="https://www.gstatic.com/charts/loader.js"></script>		
+			<!--script src="https://code.jquery.com/jquery-1.10.2.js"></script-->
+			<script src="Config/jquery.js"></script>
+		<script>
+		var flag;
+		$(function(){$("#nav-placeholder").load("nav.html");});
+		$(function(){$("#share-placeholder").load("share.html");});
+		</script>
+</head>
+<body>
+<br>
+<div class="header" ><span class="masked" style="-webkit-mask-image: url('Config/Images/ReCollect64.png');"><img id="logo" src="Config/Images/ReCollect64.png" onclick="location.reload();"/></span>
+<div class="titleUnderline" style="width: 333px;"></div>
+<span class="strapline">Share. Inspire. Discuss.</span><br>
+</div>
+<span id="top"></span>
+<div id="nav-placeholder" name="navph"></div>
+<div id="content-placeholder" name="contph" onload=""></div>
+<div id="share-placeholder" name="shareph" onload=""></div>
+<script>
+var URLfallback;
+function setRegion() {localStorage.regKey = flag+".cfg";}
+function sharePost() {
+	let site = "https://defaultdnb.github.io/ReCollect64/blog.html";
+	let iframe = window.frames["content-placeholder"];
+	let parentId = iframe.getElementsByClassName("card")[0].id;
+	let headerTitle = iframe.getElementsByClassName("title")[0].innerText;
+	let subTitle = iframe.getElementsByClassName("subtitle")[0].innerText;
+	window.open('https://twitter.com/share?text='+encodeURIComponent(headerTitle)+'%0A%0A'+encodeURIComponent(subTitle)+'%0A%0A&url='+encodeURIComponent(site)+'%23'+parentId+'%0A%0A%23N64+%23ReCollect64');
+}
+function sharePostBS() {
+	let site = "https://defaultdnb.github.io/ReCollect64/blog.html";
+	let iframe = window.frames["content-placeholder"];
+	let parentId = iframe.getElementsByClassName("card")[0].id;
+	let headerTitle = iframe.getElementsByClassName("title")[0].innerText;
+	let subTitle = iframe.getElementsByClassName("subtitle")[0].innerText;
+	window.open('https://bsky.app/intent/compose?text='+headerTitle+'%3Cbr%3E%0A%3Cbr%3E%0A'+subTitle+'%3Cbr%3E%0A%3Cbr%3E%0A'+site+'%23'+parentId+'%3Cbr%3E%0A%3Cbr%3E%0A %23N64 %23ReCollect64');
+}
+function copyLink() {
+	let iframe = window.frames["content-placeholder"];
+	let parentId = iframe.getElementsByClassName("card")[0].id;
+	let copied = "https://defaultdnb.github.io/ReCollect64/blog.html#"+parentId;
+	navigator.clipboard.writeText(copied);
+	alert("𝗟𝗜𝗡𝗞 𝗖𝗢𝗣𝗜𝗘𝗗");
+}
+function gotoend() {
+	const element = document.getElementById("bottom");
+	element.scrollIntoView({ behavior: "instant" });
+}
+function gototop() {
+	const element = document.getElementById("top");
+	element.scrollIntoView({ behavior: "instant" }); //changed from smooth
+}
+function gotologo() {
+  const element = document.getElementById("logo");
+  element.scrollIntoView({ behavior: "instant" });
+}
+document.addEventListener('DOMContentLoaded', function() {
+	if (window.location.href.match("#top")||window.location.href.match("#logo")||window.location.href.match("#bottom")) {
+		$(function(){$("#content-placeholder").load("postLinks.html");}); gototop();
+	} else if (window.location.href.match("#HallOfFame")) {
+		$(function(){$('#content-placeholder').load("Blog/Roundup/SCORES/SCORES.html");});
+	} else if (window.location.href.match("#Hist")||window.location.href.match("#hist")) {
+		$(function(){$('#content-placeholder').load("Blog/Roundup/N64History/HISTORY.html");});
+	} else if (window.location.href.match("#LTKCupV")) {
+		$(function(){$('#content-placeholder').load("Blog/Roundup/SCORES/LTKCUPV.html");});
+	} else if (window.location.href.match("#ITFSG")) {
+		$(function(){$('#content-placeholder').load("Blog/Roundup/SCORES/ITFSG/ITFSG.html");});
+	} else if (window.location.href.match("#")){
+		const prefix = window.location.href.slice(window.location.href.indexOf("#")+1,window.location.href.indexOf("#")+2);
+		const linktoget = window.location.href.slice(window.location.href.lastIndexOf(prefix)+1,window.location.href.length);
+		let rSource = 'Blog/JumpLinks/'+prefix.toUpperCase()+'LINKS.txt';
+		var rFile = new XMLHttpRequest;
+		rFile.open('get', rSource, false);
+		rFile.send();
+		let rDoc = rFile.responseText;
+		let rlines = rDoc.split("\n");
+		let rCount = rlines.length;
+		$(function(){$('#content-placeholder').load(rlines[linktoget]);});
+		document.getElementById("share-placeholder").style.display = "block";
+	} else {
+		$(function(){$("#content-placeholder").load("postLinks.html");});
+	}
+}, false);
+window.addEventListener("load", function myFunction(e) {
+	
+	//let URLresolver = "blog.html"+URLfallback;
+	
+	//window.history.pushState({page: "reset"}, "reset URL", URLresolver);
+
+	//window.history.pushState({page: "reset"}, "reset URL", "blog.html");
+	
+	//const base = document.createElement('base');
+	//base.href = 'blog.html';
+	//document.head.append(base);
+	
+});
+
+//window.onhashchange = function() {
+	//window.location.reload();
+//}
+</script>
+	<span id="bottom"></span>
+</body>
+</html>

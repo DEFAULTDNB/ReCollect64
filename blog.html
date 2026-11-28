@@ -100,23 +100,26 @@ document.addEventListener('DOMContentLoaded', function() {
 		$(function(){$("#content-placeholder").load("postLinks.html");});
 	}
 }, false);
-window.addEventListener("load", function myFunction(e) {
-	
-	//let URLresolver = "blog.html"+URLfallback;
-	
-	//window.history.pushState({page: "reset"}, "reset URL", URLresolver);
 
-	//window.history.pushState({page: "reset"}, "reset URL", "blog.html");
-	
-	//const base = document.createElement('base');
-	//base.href = 'blog.html';
-	//document.head.append(base);
-	
-});
-
-//window.onhashchange = function() {
-	//window.location.reload();
-//}
+//FIX BACK BUTTON NAV||
+const initialUrl = location.href;
+const popstateEventHandler = () => {
+  if (initialUrl !== location.href) return;
+  document.getElementById("homeButton").click();
+  //simulate a homeclick on back press.
+};
+//For mobile:
+window.addEventListener('popstate', popstateEventHandler);
+const shortGestureName = window.ontouchend === null ? 'touchend' : 'click';
+document.addEventListener(
+  shortGestureName,
+  (event) => {
+    history.pushState({}, '', location.href);
+  },
+  {
+    once: true,
+  }
+);
 </script>
 	<span id="bottom"></span>
 </body>
