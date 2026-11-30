@@ -161,11 +161,14 @@
 }
 </style>
 </head>
+<script>
+var testName;
+</script>
 <body>
 <div class="navbar" id="blankbar">
 	
 	<div class="subnav">
-		<div title="𝗛𝗢𝗠𝗘" class="subnavbtn" onclick="$(function(){$('#content-placeholder').load('postLinks.html');}); gototop(); tally();"><i class="fa-solid fa-house"></i></div>
+		<div id="homeButton" title="𝗛𝗢𝗠𝗘" class="subnavbtn" onclick="$(function(){$('#content-placeholder').load('postLinks.html');}); gototop(); tally();"><i class="fa-solid fa-house"></i></div>
 	</div>
 	
 	<div class="subnav">
@@ -179,6 +182,7 @@
 				<div class="subsubsubnav">
 					<div class="subsubsubnavbtn" title="𝗖𝗟𝗜𝗖𝗞 𝗙𝗢𝗥 𝗥𝗢𝗨𝗡𝗗𝗨𝗣" onclick="$(function(){$('#content-placeholder').load('Blog/Roundup/2026/NOVFEATURES.html');}); gototop();">NOV</div>
 						<div class="subsubsubnav-content">
+							<a onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/Misc/b446.html');}); gototop();">GE007 Optimized Released</a>
 							<a onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/Misc/b445.html');}); gototop();">Zelda OOT DS Port WIP</a>
 							<a onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/Misc/b444.html');}); gototop();">SM64 Open World Demo</a>
 							<a onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/Dreamcart/b443.html');}); gototop();">Dreamcart 64</a>
@@ -1429,7 +1433,11 @@
 	</div>
 
     <a title="𝗜𝗡𝗙𝗢" onclick="alert('𝗚𝗥𝗘𝗘𝗧𝗭:\n\nCabanon, Derek Turtle Roe, Josette, LuigiBlood.\n\n𝗥𝗘𝗖𝗢𝗟𝗟𝗘𝗖𝗧𝟲𝟰 𝗗𝗢𝗘𝗦 𝗡𝗢𝗧 & 𝗪𝗜𝗟𝗟 𝗡𝗘𝗩𝗘𝗥 𝗛𝗢𝗦𝗧 𝗥𝗢𝗠𝗦');" style="float:right"><i class="fa-solid fa-circle-info"></i></a>
-    <a title="𝗖𝗢𝗡𝗧𝗔𝗖𝗧" href="mailto:recollect64official@gmail.com" style="float:right"><i class="fa-solid fa-paper-plane"></i></a>
+    
+	<!--a title="𝗗𝗢𝗡𝗔𝗧𝗘" onclick="alert('Donate?');" style="float:right"><i class="fa-solid fa-dollar-sign"></i></a-->
+    
+	<a title="𝗖𝗢𝗡𝗧𝗔𝗖𝗧" href="mailto:recollect64official@gmail.com" style="float:right"><i class="fa-solid fa-paper-plane"></i></a>
+	
 	<a title="𝗦𝗘𝗔𝗥𝗖𝗛" onclick="keywordSearch();" style="float:right"><i class="fa-solid fa-magnifying-glass"></i></a>
 	
 </div>
@@ -1457,6 +1465,7 @@
 			}
 		$(function(){$('#content-placeholder').load('results.html');}); gototop();
 	}
+	/*
 	document.getElementById('blankbar').addEventListener('click', function (event) {
     var element = event.currentTarget;
     element.clicks = (element.clicks || 0) + 1;
@@ -1472,6 +1481,24 @@
 		
 	}
 });
+*/
+function testButton(event) {
+	
+	if (event.button === 1) {
+	
+		event.preventDefault();
+		
+		
+		//alert(this.onclick.slice((this.onclick.indexOf('Blog')),(this.onclick.indexOf('html'))));
+		
+		//alert(document.getElementsByTagName("a")[0].getAttribute("onclick"))
+		//quickLink = event.target.parentElement.parentElement.id
+		
+			window.open("https://defaultdnb.github.io/ReCollect64/blog.html"+"#"+"b445");
+		
+		}
+	}
+
 </script>
 </body>
 </html>

@@ -29,7 +29,7 @@
 <br>
 <div class="header" ><span class="masked" style="-webkit-mask-image: url('Config/Images/ReCollect64.png');"><img id="logo" src="Config/Images/ReCollect64.png" onclick="location.reload();"/></span>
 <div class="titleUnderline" style="width: 333px;"></div>
-<span class="strapline">Share. Inspire. Discuss.</span><br>
+<span class="strapline" onmousedown="WhichButton(event)">Share. Inspire. Discuss.</span><br>
 </div>
 <span id="top"></span>
 <div id="nav-placeholder" name="navph"></div>
@@ -38,6 +38,9 @@
 <script>
 var URLfallback;
 function setRegion() {localStorage.regKey = flag+".cfg";}
+
+	const initialUrl = location.href;
+
 function sharePost() {
 	let site = "https://defaultdnb.github.io/ReCollect64/blog.html";
 	let iframe = window.frames["content-placeholder"];
@@ -68,6 +71,29 @@ function gotoend() {
 function gototop() {
 	const element = document.getElementById("top");
 	element.scrollIntoView({ behavior: "instant" }); //changed from smooth
+	
+	//Might be useful to inject backbutton fix\\
+	//alert("inject back fix here")
+
+	const popstateEventHandler = () => {
+	  if (initialUrl !== location.href) return;
+	  document.getElementById("homeButton").click();
+	  //simulate a homeclick on back press.
+	};
+	window.addEventListener('popstate', popstateEventHandler);
+	//For mobile:
+	const shortGestureName = window.ontouchend === null ? 'touchend' : 'click';
+	document.addEventListener(
+	  shortGestureName,
+	  (event) => {
+		history.pushState({}, '', location.href);
+	  },
+	  {
+		once: true,
+	  }
+	);
+	//initialUrl = location.href;
+	
 }
 function gotologo() {
   const element = document.getElementById("logo");
@@ -100,16 +126,16 @@ document.addEventListener('DOMContentLoaded', function() {
 		$(function(){$("#content-placeholder").load("postLinks.html");});
 	}
 }, false);
-
-//FIX BACK BUTTON NAV||
+/*
+//TEST 2: FIX BACK BUTTON NAV\\
 const initialUrl = location.href;
 const popstateEventHandler = () => {
   if (initialUrl !== location.href) return;
   document.getElementById("homeButton").click();
   //simulate a homeclick on back press.
 };
+
 //For mobile:
-window.addEventListener('popstate', popstateEventHandler);
 const shortGestureName = window.ontouchend === null ? 'touchend' : 'click';
 document.addEventListener(
   shortGestureName,
@@ -120,6 +146,7 @@ document.addEventListener(
     once: true,
   }
 );
+*/
 </script>
 	<span id="bottom"></span>
 </body>
