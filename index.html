@@ -139,8 +139,9 @@
 	<option value="PCX" title="𝗣𝗹𝗮𝘆𝗲𝗿𝘀 𝗖𝗵𝗼𝗶𝗰𝗲/𝗠𝗶𝗹𝗹𝗶𝗼𝗻 𝗦𝗲𝗹𝗹𝗲𝗿">🌎⭐ 𝗦𝗣𝗘</option>
 <optgroup label="𝗛𝗮𝗿𝗱𝘄𝗮𝗿𝗲:">
 	<option value="HWR" title="𝗖𝗼𝗻𝘀𝗼𝗹𝗲𝘀">🕹️ 𝗖𝗢𝗡𝗦</option>
-	<option value="PAD" title="HARDWARE: CONTROLLERS">🎮 𝗣𝗔𝗗𝗦</option>
+	<option value="PAD" title="𝗖𝗼𝗻𝘁𝗿𝗼𝗹𝗹𝗲𝗿𝘀">🎮 𝗣𝗔𝗗𝗦</option>
 	<!--option value="ACC" title="HARDWARE: ACCESSORIES">💾 𝗔𝗖𝗖𝗦</option-->	
+	<option value="BKUP" title="𝗙𝗹𝗮𝘀𝗵𝗰𝗮𝗿𝘁𝘀">☠️ 𝗕𝗞𝗨𝗣</option>
 <optgroup label="𝗢𝘁𝗵𝗲𝗿:">
 	<option value="N64DD" title="𝗡𝟲𝟰𝗗𝗗 𝗗𝗶𝘀𝗸𝘀">🇯🇵 🌏 𝟲𝟰𝗗𝗗</option>
 	<option value="IQUE" title="𝗶𝗤𝘂𝗲 𝗚𝗮𝗺𝗲𝘀">🇨🇳 🌏 𝗜𝗤𝗨𝗘</option>	
@@ -215,7 +216,7 @@
 document.getElementById("start").style.display = "block";
 function spitFacts() {
 	fetch('Config/facts.cfg')
-    .then(response => {
+  .then(response => {
 		return response.text();
 	})
 	.then(data => {
@@ -463,9 +464,10 @@ var prevRegion = localStorage.regKey; //needs implementing to fix cust.cfg
 	if (document.getElementById("Region").value == "JS") {var myToast = Toastify({className: "PopStyle", text: " 𝗝𝗮𝗽𝗮𝗻𝗲𝘀𝗲 𝗦𝗮𝗺𝗽𝗹𝗲𝘀:\n\nJapanese store demos.", style: {background: '#EB6319', color: "white"}, avatar: "Config/Images/SAMPLE.png", close: true, duration: 5000}); myToast.showToast();}
 	if (document.getElementById("Region").value == "BRA") {var myToast = Toastify({className: "PopStyle", text: " 𝗕𝗿𝗮𝘇𝗶𝗹𝗶𝗮𝗻 𝗚𝗮𝗺𝗲𝘀:\n\nPlaytronic/Gradiente releases.", style: {background: '#009C3B', color: "#FEDF00"}, avatar: "Config/Images/Alert.gif", close: true, duration: 5000}); myToast.showToast(); document.getElementById('mbrasil').style.animation="mbrasilfade 2.5s ease-in"; document.getElementById('mbrasil').addEventListener("animationend", (e) => e.target.style.animation = '');}
 	if (document.getElementById("Region").value == "HWR") {var myToast = Toastify({className: "PopStyle", text: " 𝗖𝗼𝗻𝘀𝗼𝗹𝗲𝘀 𝗮𝗻𝗱 𝗕𝘂𝗻𝗱𝗹𝗲𝘀:\n\nGlobal variants & bundles.", style: {background: '#EB6319', color: "white"}, avatar: "Config/Images/N64.gif", close: true, duration: 5000}); myToast.showToast();}
-	if (document.getElementById("Region").value == "PAD") {var myToast = Toastify({className: "PopStyle", text: " 𝗖𝗼𝗻𝘁𝗿𝗼𝗹𝗹𝗲𝗿𝘀:\n\nGlobal variants.", style: {background: 'grey', color: "white"}, avatar: "Config/Images/N64.gif", close: true, duration: 5000}); myToast.showToast();}
-	if (document.getElementById("Region").value == "AFT") {var myToast = Toastify({className: "PopStyle", text: " 𝗔𝗳𝘁𝗲𝗿𝗺𝗮𝗿𝗸𝗲𝘁 𝗚𝗮𝗺𝗲𝘀:\n\nGames released after 2002.", style: {background: 'Black', color: "white"}, avatar: "Config/Images/N64.gif", close: true, duration: 5000}); myToast.showToast();}
+	if (document.getElementById("Region").value == "PAD") {var myToast = Toastify({className: "PopStyle", text: " 𝗖𝗼𝗻𝘁𝗿𝗼𝗹𝗹𝗲𝗿𝘀:\n\nGlobal variants.", style: {background: "grey", color: "white"}, avatar: "Config/Images/N64.gif", close: true, duration: 5000}); myToast.showToast();}
+	if (document.getElementById("Region").value == "AFT") {var myToast = Toastify({className: "PopStyle", text: " 𝗔𝗳𝘁𝗲𝗿𝗺𝗮𝗿𝗸𝗲𝘁 𝗚𝗮𝗺𝗲𝘀:\n\nGames released after 2002.", style: {background: "Black", color: "white"}, avatar: "Config/Images/N64.gif", close: true, duration: 5000}); myToast.showToast();}
 	if (document.getElementById("Region").value == "M64") {var myToast = Toastify({className: "PopStyle", text: " 𝗠𝗼𝗱𝗥𝗲𝘁𝗿𝗼 𝗥𝗲𝗹𝗲𝗮𝘀𝗲𝘀:\n\nM64 release titles.", style: {background: "#ff01a1", color: "#ffb400"}, avatar: "Config/Images/M64.png", close: true, duration: 5000}); myToast.showToast();}
+	if (document.getElementById("Region").value == "BKUP") {var myToast = Toastify({className: "PopStyle", text: " 𝗕𝗮𝗰𝗸𝘂𝗽 𝗗𝗲𝘃𝗶𝗰𝗲𝘀:\n\nFashcarts & copiers.", style: {background: "black", color: "white"}, avatar: "Config/Images/BKUP.png", close: true, duration: 5000}); myToast.showToast();}
 
 }
 function readFile2(e) {
@@ -641,79 +643,79 @@ myCount = 0;
 			if (gTitle + " " + gRegion === myList[w][0]) {
 				if (gRegion.match("NFR")||gRegion.match("ALTN")||gRegion.match("ANFR")){
 					if (isIt.match(/cartridge/gi)) {
-					gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗡𝗙𝗥 𝗴𝗮𝗺𝗲'>🏆</span>";
-					div.style.backgroundColor = "rgba(0,255,0,0.3)";
-					myNeedList.splice(myNeedList.indexOf(gTitle),1);
+						gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗡𝗙𝗥 𝗴𝗮𝗺𝗲'>🏆</span>";
+						div.style.backgroundColor = "rgba(0,255,0,0.3)";
+						myNeedList.splice(myNeedList.indexOf(gTitle),1);
 					}
 				} else if (gRegion.match("IQUE")){
 					if (isIt.match(/cartridge/gi) && isIt.match(/boxed/gi) && isIt.match(/manual/gi)) {
-					gotOrNot = "<span class='got' title='𝗜𝗻𝗰𝗿𝗲𝗱𝗶𝗯𝗹𝗲 𝗜𝗤𝗨𝗘 𝗰𝗼𝗹𝗹𝗲𝗰𝘁𝗼𝗿!'>🏆</span>";
-					div.style.backgroundColor = "rgba(0,255,0,0.3)";
-					myNeedList.splice(myNeedList.indexOf(gTitle),1);
+						gotOrNot = "<span class='got' title='𝗜𝗻𝗰𝗿𝗲𝗱𝗶𝗯𝗹𝗲 𝗜𝗤𝗨𝗘 𝗰𝗼𝗹𝗹𝗲𝗰𝘁𝗼𝗿!'>🏆</span>";
+						div.style.backgroundColor = "rgba(0,255,0,0.3)";
+						myNeedList.splice(myNeedList.indexOf(gTitle),1);
 					} else if (isIt.match(/cartridge/gi) && isIt.match(/manual/gi)) {
-					gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗴𝗮𝗺𝗲 & 𝗺𝗮𝗻𝘂𝗮𝗹'>⭐▪️▫️</span>";
-					div.style.backgroundColor = "rgba(0,255,0,0.3)";
-					myNeedList.splice(myNeedList.indexOf(gTitle),1);
+						gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗴𝗮𝗺𝗲 & 𝗺𝗮𝗻𝘂𝗮𝗹'>⭐▪️▫️</span>";
+						div.style.backgroundColor = "rgba(0,255,0,0.3)";
+						myNeedList.splice(myNeedList.indexOf(gTitle),1);
 					} else if (isIt.match(/cartridge/gi) && isIt.match(/boxed/gi)) {
-					gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗴𝗮𝗺𝗲 & 𝗯𝗼𝘅'>⭐▫️▪️</span>";
-					div.style.backgroundColor = "rgba(0,255,0,0.3)";
-					myNeedList.splice(myNeedList.indexOf(gTitle),1);
+						gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗴𝗮𝗺𝗲 & 𝗯𝗼𝘅'>⭐▫️▪️</span>";
+						div.style.backgroundColor = "rgba(0,255,0,0.3)";
+						myNeedList.splice(myNeedList.indexOf(gTitle),1);
 					} else if (isIt.match(/cartridge/gi)) {
-					div.style.filter = "none";
-					gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗴𝗮𝗺𝗲'>⭐▪️▪️</span>";
-					div.style.backgroundColor = "rgba(0,255,0,0.3)";
-					myNeedList.splice(myNeedList.indexOf(gTitle),1);		
+						div.style.filter = "none";
+						gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗴𝗮𝗺𝗲'>⭐▪️▪️</span>";
+						div.style.backgroundColor = "rgba(0,255,0,0.3)";
+						myNeedList.splice(myNeedList.indexOf(gTitle),1);		
 					} else if (isIt.match(/boxed/gi) && isIt.match(/manual/gi)) {
-					gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗯𝗼𝘅 & 𝗺𝗮𝗻𝘂𝗮𝗹'>◾▫️▫️</span>";
+						gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗯𝗼𝘅 & 𝗺𝗮𝗻𝘂𝗮𝗹'>◾▫️▫️</span>";
 					} else if (isIt.match(/manual/gi)) {
-					gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗺𝗮𝗻𝘂𝗮𝗹'>◾◾▫️</span>";
+						gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗺𝗮𝗻𝘂𝗮𝗹'>◾◾▫️</span>";
 					} else if (isIt.match(/boxed/gi)) {
-					gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗯𝗼𝘅'>◾▫️◾</span>";
+						gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗯𝗼𝘅'>◾▫️◾</span>";
 					}
 				} else if (gRegion.match("LRGC")){
 					if (isIt.match(/sealed/gi)) {
-					gotOrNot = "<span class='got' title='𝗗𝗲𝗱𝗶𝗰𝗮𝘁𝗲𝗱 𝗠𝗜𝗕 𝗖𝗼𝗹𝗹𝗲𝗰𝘁𝗼𝗿!'>🏆</span>";
-					div.style.backgroundColor = "rgba(255,255,0,0.3)";
-					myNeedList.splice(myNeedList.indexOf(gTitle),1);
+						gotOrNot = "<span class='got' title='𝗗𝗲𝗱𝗶𝗰𝗮𝘁𝗲𝗱 𝗠𝗜𝗕 𝗖𝗼𝗹𝗹𝗲𝗰𝘁𝗼𝗿!'>🏆</span>";
+						div.style.backgroundColor = "rgba(255,255,0,0.3)";
+						myNeedList.splice(myNeedList.indexOf(gTitle),1);
 					} else if (isIt.match(/cartridge/gi)) {
-					div.style.filter = "none";
-					gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗴𝗮𝗺𝗲'>⭐▪️</span>";
-					div.style.backgroundColor = "rgba(0,255,0,0.3)";
-					myNeedList.splice(myNeedList.indexOf(gTitle),1);
+						div.style.filter = "none";
+						gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗴𝗮𝗺𝗲'>⭐▪️</span>";
+						div.style.backgroundColor = "rgba(0,255,0,0.3)";
+						myNeedList.splice(myNeedList.indexOf(gTitle),1);
 					} else if (isIt.match(/boxed/gi)) {
-					gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗯𝗼𝘅'>◾▫️</span>";
-					}				
+						gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗯𝗼𝘅'>◾▫️</span>";
+					}
 				} else {
 					if (isIt.match(/sealed/gi)) {
-					div.style.filter = "none";
-					gotOrNot = "<span class='got' title='𝗗𝗲𝗱𝗶𝗰𝗮𝘁𝗲𝗱 𝗠𝗜𝗕 𝗖𝗼𝗹𝗹𝗲𝗰𝘁𝗼𝗿!'>🏆</span>";
-					div.style.backgroundColor = "rgba(255,255,0,0.3)";
-					myNeedList.splice(myNeedList.indexOf(gTitle),1);
+						div.style.filter = "none";
+						gotOrNot = "<span class='got' title='𝗗𝗲𝗱𝗶𝗰𝗮𝘁𝗲𝗱 𝗠𝗜𝗕 𝗖𝗼𝗹𝗹𝗲𝗰𝘁𝗼𝗿!'>🏆</span>";
+						div.style.backgroundColor = "rgba(255,255,0,0.3)";
+						myNeedList.splice(myNeedList.indexOf(gTitle),1);
 					} else if (isIt.match(/cartridge/gi) && isIt.match(/boxed/gi) && isIt.match(/manual/gi)) {
-					gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗴𝗮𝗺𝗲, 𝗯𝗼𝘅 & 𝗺𝗮𝗻𝘂𝗮𝗹'>⭐▫️▫️▪️</span>";
-					div.style.backgroundColor = "rgba(0,255,0,0.3)";
-					myNeedList.splice(myNeedList.indexOf(gTitle),1);
+						gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗴𝗮𝗺𝗲, 𝗯𝗼𝘅 & 𝗺𝗮𝗻𝘂𝗮𝗹'>⭐▫️▫️▪️</span>";
+						div.style.backgroundColor = "rgba(0,255,0,0.3)";
+						myNeedList.splice(myNeedList.indexOf(gTitle),1);
 					} else if (isIt.match(/cartridge/gi) && (isIt.match(/manual/gi))) {
-					gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗴𝗮𝗺𝗲 & 𝗺𝗮𝗻𝘂𝗮𝗹'>⭐▪️▫️▪️</span>";
-					div.style.backgroundColor = "rgba(0,255,0,0.3)";
-					myNeedList.splice(myNeedList.indexOf(gTitle),1);
+						gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗴𝗮𝗺𝗲 & 𝗺𝗮𝗻𝘂𝗮𝗹'>⭐▪️▫️▪️</span>";
+						div.style.backgroundColor = "rgba(0,255,0,0.3)";
+						myNeedList.splice(myNeedList.indexOf(gTitle),1);
 					} else if (isIt.match(/cartridge/gi) && isIt.match(/boxed/gi)) {
-					gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗴𝗮𝗺𝗲 & 𝗯𝗼𝘅'>⭐▫️▪️▪️</span>";
-					div.style.backgroundColor = "rgba(0,255,0,0.3)";
-					myNeedList.splice(myNeedList.indexOf(gTitle),1);
+						gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗴𝗮𝗺𝗲 & 𝗯𝗼𝘅'>⭐▫️▪️▪️</span>";
+						div.style.backgroundColor = "rgba(0,255,0,0.3)";
+						myNeedList.splice(myNeedList.indexOf(gTitle),1);
 					} else if (isIt.match(/cartridge/gi)) {
-					gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗴𝗮𝗺𝗲'>⭐▪️▪️▪️</span>";
-					div.style.backgroundColor = "rgba(0,255,0,0.3)";
-					myNeedList.splice(myNeedList.indexOf(gTitle),1);		
+						gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗴𝗮𝗺𝗲'>⭐▪️▪️▪️</span>";
+						div.style.backgroundColor = "rgba(0,255,0,0.3)";
+						myNeedList.splice(myNeedList.indexOf(gTitle),1);		
 					} else if (isIt.match(/boxed/gi) && isIt.match(/manual/gi)) {
-					div.style.filter = "none";
-					gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗯𝗼𝘅 & 𝗺𝗮𝗻𝘂𝗮𝗹'>◾▫️▫️◾</span>";
+						div.style.filter = "none";
+						gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗯𝗼𝘅 & 𝗺𝗮𝗻𝘂𝗮𝗹'>◾▫️▫️◾</span>";
 					} else if (isIt.match(/manual/gi)) {
-					div.style.filter = "none";
-					gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗺𝗮𝗻𝘂𝗮𝗹'>◾◾▫️◾</span>";
+						div.style.filter = "none";
+						gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗺𝗮𝗻𝘂𝗮𝗹'>◾◾▫️◾</span>";
 					} else if (isIt.match(/boxed/gi)) {
-					div.style.filter = "none";
-					gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗯𝗼𝘅'>◾▫️◾◾</span>";
+						div.style.filter = "none";
+						gotOrNot = "<span class='got' title='𝗢𝘄𝗻𝗲𝗱: 𝗯𝗼𝘅'>◾▫️◾◾</span>";
 					} else {
 					}
 				}
@@ -722,15 +724,21 @@ myCount = 0;
 		//INITIAL THUMBNAIL INFO\\
 		if (div.style.backgroundColor) {
 		myCount = myCount + 1; //if got no greyscale
-			if (document.getElementById("Region").value == "HWR"||document.getElementById("Region").value == "PAD") { //hardware mod
+			if (document.getElementById("Region").value == "HWR"||document.getElementById("Region").value == "PAD") { //hardware mod + PADS
 				div.innerHTML = "<div id='"+gTitle.replace(/ /g,"_")+"'><img id='"+coverFlow[i]+"' decoding='async' role='presentation' loading='lazy' src='Thumbs/"+gRegion+"/"+gTitle+" "+gRegion+".jpg' style='position:relative; float: left; left: 5px; top: 4px; height: 172px; filter: grayscale(10%);'/></div><div style='position:relative; float: right; width: 41%;'>"+gotOrNot+"<br><span id='"+coverFlow[i]+"Span' style='padding:5px 5px;font-weight:bold;'>"+gTitle+"</span><br><span style='font-size:11pt'><span style='color:yellow'>Date: </span>"+gYear+"</span><br><span style='font-size:11pt'><span style='color:yellow'>Region: </span>"+gRegion+"<br><span style='font-size:11pt'><span style='color:yellow'>Publisher: </span>"+gPublisher+"</span></div>";
+			} else if (document.getElementById("Region").value == "BKUP") { //FLASHCARTS
+				div.innerHTML = "<div id='"+gTitle.replace(/ /g,"_")+"'><img id='"+coverFlow[i]+"' decoding='async' role='presentation' loading='lazy' src='Thumbs/"+gRegion+"/"+gTitle+" "+gRegion+".jpg' style='position:relative; float: left; left: 5px; top: 4px; height: 172px; filter: grayscale(10%);'/></div><div style='position:relative; float: right; width: 41%;'>"+gotOrNot+"<br><span id='"+coverFlow[i]+"Span' style='padding:5px 5px;font-weight:bold;'>"+gTitle+"</span><br><span style='font-size:11pt'><span style='color:yellow'>Date: </span>"+gYear+"</span><br><span style='font-size:11pt'><span style='color:yellow'>Publisher: </span>"+gPublisher+"</span></div>";
+			
 			} else {
 				div.innerHTML = "<div id='"+gTitle.replace(/ /g,"_")+"'><img id='"+coverFlow[i]+"' decoding='async' role='presentation' loading='lazy' src='Thumbs/"+gRegion+"/"+gTitle+" "+gRegion+".jpg' style='position:relative; float: left; left: 5px; top: 4px; height: 172px; filter: grayscale(10%);'/></div><div style='position:relative; float: right; width: 41%;'>"+gotOrNot+"<br><span id='"+coverFlow[i]+"Span' style='padding:5px 5px;font-weight:bold;'>"+gTitle+"</span><br><span style='font-size:11pt'><span style='color:yellow'>Date: </span>"+gYear+"</span><br><span style='font-size:11pt'><span style='color:yellow'>Genre: </span>"+gGenre+"<br><span style='color:yellow;font-size:11pt;'>Score: </span>"+gScore+"%</span><br><span style='font-size:11pt'><span style='color:yellow'>Region: </span>"+gRegion+"</span></div>";
 			}
 			div.className = "thumbnail";
 		} else { //if got greyscale
-			if (document.getElementById("Region").value == "HWR"||document.getElementById("Region").value == "PAD") {//hardware mod
+			if (document.getElementById("Region").value == "HWR"||document.getElementById("Region").value == "PAD") {//hardware mod + PADS				
 				div.innerHTML = "<div id='"+gTitle.replace(/ /g,"_")+"'><img id='"+coverFlow[i]+"' decoding='async' role='presentation' loading='lazy' src='Thumbs/"+gRegion+"/"+gTitle+" "+gRegion+".jpg' style='position:relative; float: left; left: 5px; top: 4px; height: 172px; filter: grayscale(95%);'/></div><div style='position:relative; float: right; width: 41%;'>"+gotOrNot+"<br><span id='"+coverFlow[i]+"Span' style='padding:5px 5px;font-weight:bold;'>"+gTitle+"</span><br><span style='font-size:11pt'><span style='color:yellow'>Date: </span>"+gYear+"</span><br><span style='font-size:11pt'><span style='color:yellow'>Region: </span>"+gRegion+"<br><span style='font-size:11pt'><span style='color:yellow'>Publisher: </span>"+gPublisher+"</span></div>";
+			} else if (document.getElementById("Region").value == "BKUP") {//FLASHCARTS				
+				div.innerHTML = "<div id='"+gTitle.replace(/ /g,"_")+"'><img id='"+coverFlow[i]+"' decoding='async' role='presentation' loading='lazy' src='Thumbs/"+gRegion+"/"+gTitle+" "+gRegion+".jpg' style='position:relative; float: left; left: 5px; top: 4px; height: 172px; filter: grayscale(95%);'/></div><div style='position:relative; float: right; width: 41%;'>"+gotOrNot+"<br><span id='"+coverFlow[i]+"Span' style='padding:5px 5px;font-weight:bold;'>"+gTitle+"</span><br><span style='font-size:11pt'><span style='color:yellow'>Date: </span>"+gYear+"</span><br><span style='font-size:11pt'><span style='color:yellow'>Publisher: </span>"+gPublisher+"</span></div>";
+			
 			} else {
 				div.innerHTML = "<div id='"+gTitle.replace(/ /g,"_")+"'><img id='"+coverFlow[i]+"' decoding='async' role='presentation' loading='lazy' src='Thumbs/"+gRegion+"/"+gTitle+" "+gRegion+".jpg' style='position:relative; float: left; left: 5px; top: 4px; height: 172px; filter: grayscale(95%);'/></div><div style='position:relative; float: right; width: 41%;'>"+gotOrNot+"<br><span id='"+coverFlow[i]+"Span' style='padding:5px 5px;font-weight:bold;'>"+gTitle+"</span><br><span style='font-size:11pt'><span style='color:yellow'>Date: </span>"+gYear+"</span><br><span style='font-size:11pt'><span style='color:yellow'>Genre: </span>"+gGenre+"<br><span style='color:yellow;font-size:11pt;'>Score: </span>"+gScore+"%</span><br><span style='font-size:11pt'><span style='color:yellow'>Region: </span>"+gRegion+"</span></div>";
 			}
@@ -743,7 +751,7 @@ myCount = 0;
 		//INITIAL THUMBNAIL FIXES PER REGION\\
 		if (lines[info].match("REGION=A ")) {
 			if (gTitle.includes("Pokemon Pokemaniac Bundle")||gTitle.includes("N64 Twin Controller Pack")){ //CONSOLES bespoke fix
-				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto";  document.getElementById(coverFlow[i]).style.top = "25px";
+				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.top = "25px";
 			}
 			if (gTitle.includes("Vigilante 8")){
 				document.getElementById(coverFlow[i]).setAttribute('onerror', 'this.src="Thumbs/UKV/'+gTitle+' UKV.jpg"');
@@ -758,11 +766,11 @@ myCount = 0;
 			if (gTitle.includes("Console")){ //CONSOLES bespoke fix //too general?
 				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto";
 			} else {
-				document.getElementById(coverFlow[i]).setAttribute('onerror', 'this.src="Thumbs/U/'+gTitle+' U.jpg"');//cart fallback
+				document.getElementById(coverFlow[i]).setAttribute('onerror', 'this.src="Thumbs/U/'+gTitle+' U.jpg"');//Cover fallback (NOT NEEDED ANY MORE!)
 			}
 		} else if (lines[info].match("REGION=AS ")){
 			if (gTitle.includes(" Console")){
-				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto";  document.getElementById(coverFlow[i]).style.top = "25px";
+				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.top = "25px";
 			}			
 		} else if (lines[info].match("REGION=BRB ")){
 			if (gTitle.includes("Tooie")||gTitle.includes("Donald")){ //BIG BOX BUNDLE FIX
@@ -793,9 +801,9 @@ myCount = 0;
 		} else if (lines[info].match("REGION=PCU ")||lines[info].match("REGION=ALTU ")||lines[info].match("REGION=CAN ")||lines[info].match("REGION=ALTC ")||lines[info].match("REGION=MSA ")||lines[info].match("REGION=HK ")||lines[info].match("REGION=UV1 ")||lines[info].match("REGION=UV2 ")||lines[info].match("REGION=UV3 ")||lines[info].match("REGION=KO ")){
 			document.getElementById(coverFlow[i]).setAttribute('onerror', 'this.src="Thumbs/U/'+gTitle+' U.jpg"');
 			if (gTitle.includes("Hyundai Comboy 64")){
-				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto";  document.getElementById(coverFlow[i]).style.top = "25px";
+				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.top = "25px";
 			} else if (gTitle.includes("Console")){
-				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto";  document.getElementById(coverFlow[i]).style.top = "25px";
+				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.top = "25px";
 			}
 			
 		} else if (lines[info].match("REGION=PCE1 ")||lines[info].match("REGION=PCE2 ")||lines[info].match("REGION=PCE3 ")){
@@ -805,10 +813,10 @@ myCount = 0;
 		} else if (lines[info].match("REGION=E ")){
 			document.getElementById(coverFlow[i]).setAttribute('onerror', 'this.src="Thumbs/UKV/'+gTitle+' UKV.jpg"');
 			if (gTitle.match("Pokemon Stadium Battle Set")){ //CONSOLES bespoke fix
-				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto";  document.getElementById(coverFlow[i]).style.top = "25px";
+				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.top = "25px";
 			}
 			if (gTitle.includes("Funtastic")||gTitle.includes("Sleeved Bundle")){ //CONSOLES bespoke fix //too general?
-				document.getElementById(coverFlow[i]).style.width = "220px"; document.getElementById(coverFlow[i]).style.height = "auto";  document.getElementById(coverFlow[i]).style.top = "15px";
+				document.getElementById(coverFlow[i]).style.width = "220px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.top = "15px";
 			}
 			if (gTitle.includes("Donut Dodo")){
 				document.getElementById(coverFlow[i]).setAttribute('src', "Thumbs/E/Donut Dodo E.jpg");
@@ -850,9 +858,9 @@ myCount = 0;
 			if (document.getElementById("Region").value == "HWR"){
 				if (gTitle.includes("Console")||gTitle.includes("Clear Black")||gTitle.includes("Daiei Hawks Exclusive")||gTitle.includes("Midnight Blue")||gTitle.includes("Toys R Us Exclusive")||gTitle.includes("and White")||gTitle.includes("ANA All Nippon")||gTitle.includes("JUSCO 30th")||gTitle.includes("Lawson Station Exclusive")){ //CONSOLES bespoke fix
 					document.getElementById(coverFlow[i]).setAttribute('onerror', 'this.src="Thumbs/J/Charcoal Grey Console J.jpg"');
-					document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto";  document.getElementById(coverFlow[i]).style.top = "20px";
+					document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.top = "20px";
 				} else if (gTitle.includes("Pikachu Edition")){ // bespoke fix..why
-					document.getElementById(coverFlow[i]).style.width = "220px"; document.getElementById(coverFlow[i]).style.height = "auto";  document.getElementById(coverFlow[i]).style.top = "7px";		
+					document.getElementById(coverFlow[i]).style.width = "220px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.top = "7px";		
 				}
 				
 			} else if (document.getElementById("Region").value == "PAD"){
@@ -912,7 +920,7 @@ myCount = 0;
 		} else if (lines[info].match("REGION=TW ")){
 				document.getElementById(coverFlow[i]).setAttribute('onerror', 'this.src="Thumbs/HK/'+gTitle+' HK.jpg"');
 			if (gTitle.includes("Console")||gTitle.includes("Clear Black")){
-				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto";  document.getElementById(coverFlow[i]).style.top = "25px";
+				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.top = "25px";
 			} else if (gTitle.includes("Hoshi")){
 				document.getElementById(coverFlow[i]).style.width = "126px"; document.getElementById(coverFlow[i]).style.left = "65px";
 			
@@ -956,10 +964,10 @@ myCount = 0;
 			
 			if (gRegion === "F"||gRegion === "SCN"){
 				if (gTitle.includes("Pokemon Stadium Battle Set")|| gTitle.includes("Atomic Purple Controller Bundle")){ //F/SCN fix
-					document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto";  document.getElementById(coverFlow[i]).style.top = "25px";
+					document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.top = "25px";
 				}
 			} else { //UKV fix
-				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto";  document.getElementById(coverFlow[i]).style.top = "3px";
+				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.top = "3px";
 			}
 			
 		//^ blanket fix end ^\\
@@ -972,7 +980,7 @@ myCount = 0;
 				document.getElementById(coverFlow[i]).setAttribute('src', "Thumbs/U/Donut Dodo U.jpg");
 			}
 			if (gTitle.match(/Atomic Purple Controller Bundle|Gold Toys R Us Exclusive/g)){ //CONSOLES fix
-				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto";  document.getElementById(coverFlow[i]).style.top = "25px";
+				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.top = "25px";
 			}			
 			if (gTitle.match(/Analogue 3D|ModRetro M64/g)){
 				document.getElementById(coverFlow[i]).setAttribute('src', "Consoles/"+gTitle+".png");
@@ -989,10 +997,10 @@ myCount = 0;
 		} else if (gTitle.match(/Controller|8BitDo/g)){
 			if (gTitle.match(/Foxdata|LodgeNet|Nintendo Power|1994|1995|Hyundai|1997 Prize|Product Testing|M64/g)) {
 				document.getElementById(coverFlow[i]).setAttribute('src', "Controllers/"+gTitle+".png");
-				document.getElementById(coverFlow[i]).style.width = "170px"; document.getElementById(coverFlow[i]).style.height = "auto";  document.getElementById(coverFlow[i]).style.left = "35px"; document.getElementById(coverFlow[i]).style.top = "10px";
+				document.getElementById(coverFlow[i]).style.width = "170px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.left = "35px"; document.getElementById(coverFlow[i]).style.top = "10px";
 			} else if (gTitle.match(/Metallic Blue|Metallic Green|Metallic Grey|Pearl Purple/g)) { //Temp ASCII fix.
 				document.getElementById(coverFlow[i]).setAttribute('src', "Controllers/"+gTitle.slice(0, gTitle.indexOf("Controller")-1)+".png");
-				document.getElementById(coverFlow[i]).style.width = "170px"; document.getElementById(coverFlow[i]).style.height = "auto";  document.getElementById(coverFlow[i]).style.left = "35px"; document.getElementById(coverFlow[i]).style.top = "10px";
+				document.getElementById(coverFlow[i]).style.width = "170px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.left = "35px"; document.getElementById(coverFlow[i]).style.top = "10px";
 			
 			
 			} else {
@@ -1016,11 +1024,49 @@ myCount = 0;
 			
 		} else if (gTitle.match(/Hyperkin/g)){
 			document.getElementById(coverFlow[i]).setAttribute('src', "Controllers/"+gTitle+".png");
-			document.getElementById(coverFlow[i]).style.width = "170px"; document.getElementById(coverFlow[i]).style.height = "auto";  document.getElementById(coverFlow[i]).style.left = "35px"; document.getElementById(coverFlow[i]).style.top = "10px";
+			document.getElementById(coverFlow[i]).style.width = "170px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.left = "35px"; document.getElementById(coverFlow[i]).style.top = "10px";
 		
 		} else if (gTitle.match(/M64 Pro/g)){
 			document.getElementById(coverFlow[i]).setAttribute('src', "Controllers/"+gTitle+".png");
-			document.getElementById(coverFlow[i]).style.width = "170px"; document.getElementById(coverFlow[i]).style.height = "auto";  document.getElementById(coverFlow[i]).style.left = "35px"; document.getElementById(coverFlow[i]).style.top = "10px";
+			document.getElementById(coverFlow[i]).style.width = "170px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.left = "35px"; document.getElementById(coverFlow[i]).style.top = "10px";
+		
+		}
+		
+		if (gTitle.match(/EverDrive|SummerCart64|N64 Cart TPO|N64 Myth|64Drive/g)) {
+		
+			document.getElementById(coverFlow[i]).setAttribute('src', "Devices/"+gTitle+".png");
+			document.getElementById(coverFlow[i]).style.height = "155px"; document.getElementById(coverFlow[i]).style.left = "12px"; document.getElementById(coverFlow[i]).style.top = "10px";
+		
+		}
+		
+		if (gTitle.match(/Doctor V64/g)) {
+			if (gTitle.match(/Jr/g)) {
+				document.getElementById(coverFlow[i]).setAttribute('src', "Devices/"+gTitle+".png");
+				document.getElementById(coverFlow[i]).style.width = "150px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.left = "50px"; document.getElementById(coverFlow[i]).style.top = "5px";
+			} else {		
+				document.getElementById(coverFlow[i]).setAttribute('src', "Devices/Boxes/"+gTitle+".png");
+				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.left = "5px"; document.getElementById(coverFlow[i]).style.top = "15px";
+			}
+			
+		} else if (gTitle.match(/CD64/g)) {
+		
+			document.getElementById(coverFlow[i]).setAttribute('src', "Devices/Boxes/"+gTitle+".png");
+			
+			if (gTitle.match(/Plus/g)) {
+				document.getElementById(coverFlow[i]).style.width = "220px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.left = "20px"; document.getElementById(coverFlow[i]).style.top = "5px";
+			} else {
+				document.getElementById(coverFlow[i]).style.width = "190px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.left = "30px"; document.getElementById(coverFlow[i]).style.top = "5px";
+			}
+
+		} else if (gTitle.match(/Mr Backup Z64/g)){
+			
+			document.getElementById(coverFlow[i]).setAttribute('src', "Devices/Boxes/Mr Backup Z64.png");
+			document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.left = "5px"; document.getElementById(coverFlow[i]).style.top = "20px";
+		
+		} else if (gTitle.match(/Tri-Star 64/g)) {
+			
+			document.getElementById(coverFlow[i]).setAttribute('src', "Devices/Boxes/"+gTitle+".png");
+			document.getElementById(coverFlow[i]).style.width = "220px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.left = "15px"; document.getElementById(coverFlow[i]).style.top = "8px";
 		
 		}
 		
@@ -1175,7 +1221,7 @@ function reply_click(clicked_id){
 
 		default:
 		//no manual/no box/unsealed
-		if (gameTitle.match(/Remute R64/g)){
+		if (gameTitle.match(/Remute R64|EverDrive|SummerCart64|N64 Cart TPO|Dr V64 JR/g)){
 			document.getElementById("container").innerHTML = '<div id="'+gameRegions+"cart"+'"><span title="Game?"><div id="CARTPNG"></div><input id="'+gameRegions+"cartridge"+'" type="checkbox" onclick="check_click(this.id)"></span><span id="cOwn"></span>&nbsp;<span id="'+gameRegions+"cartridgeSpent"+'"><span title="𝗜𝗻𝘀𝗲𝗿𝘁 𝘃𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱" class="editable" onclick="cMoney()">✏️ </span><span title="𝗩𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱:"class="cPaid"></span></span></div>';
 		//no manual only
 		} else if (gameTitle.match(/Star Wars Episode I Racer Classic Edition|Star Wars Shadows of the Empire Classic Edition|Party Cannon Subjected to a Partying|Belushi Speedball What us Worry/g)) {
@@ -1192,6 +1238,14 @@ function reply_click(clicked_id){
 				if (gameTitle.match(/Foxdata|LodgeNet|Nintendo Power|1994|1995|Hyundai|1997 Prize|Product Testing|M64/g)){
 					document.getElementById("container").innerHTML = '<div id="'+gameRegions+"cart"+'"><span title="Controller?"><div id="CPADPNG"></div><input id="'+gameRegions+"cartridge"+'" type="checkbox" onclick="check_click(this.id)"></span><span id="cOwn"></span>&nbsp;<span id="'+gameRegions+"cartridgeSpent"+'"><span title="𝗜𝗻𝘀𝗲𝗿𝘁 𝘃𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱" class="editable" onclick="cMoney()">✏️ </span><span title="𝗩𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱:"class="cPaid"></span></span></div>';
 				}
+				
+		} else if (Region.options[Region.selectedIndex].value == "BKUP"){
+			if (gameTitle.match(/EverDrive|SummerCart64|N64 Cart TPO|N64 Myth/gi)){
+				document.getElementById("container").innerHTML = '<div id="'+gameRegions+"cart"+'"><span title="Device?"><div id="CARTPNG"></div><input id="'+gameRegions+"cartridge"+'" type="checkbox" onclick="check_click(this.id)"></span><span id="cOwn"></span>&nbsp;<span id="'+gameRegions+"cartridgeSpent"+'"><span title="𝗜𝗻𝘀𝗲𝗿𝘁 𝘃𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱" class="editable" onclick="cMoney()">✏️ </span><span title="𝗩𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱:"class="cPaid"></span></span></div>';
+			} else {
+				document.getElementById("container").innerHTML = '<div id="'+gameRegions+"cart"+'"><span title="Console?"><div id="CONSPNG"></div><input id="'+gameRegions+"cartridge"+'" type="checkbox" onclick="check_click(this.id)"></span><span id="cOwn"></span>&nbsp;<span id="'+gameRegions+"cartridgeSpent"+'"><span title="𝗜𝗻𝘀𝗲𝗿𝘁 𝘃𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱" class="editable" onclick="cMoney()">✏️ </span><span title="𝗩𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱:"class="cPaid"></span></span><br><span title="Box?"><div id="BOXPNG"></div><input id="'+gameRegions+"boxed"+'" type="checkbox" onclick="check_click(this.id)"></span><span id="bOwn"></span>&nbsp;<span id="'+gameRegions+"boxedSpent"+'"><span title="𝗜𝗻𝘀𝗲𝗿𝘁 𝘃𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱" class="editable" onclick="bMoney()">✏️ </span><span title="𝗩𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱:"class="bPaid"></span></span><br><span title="Manual?"><div id="MANPNG"></div><input id="'+gameRegions+"manual"+'" type="checkbox" onclick="check_click(this.id)"></span><span id="mOwn"></span>&nbsp;<span id="'+gameRegions+"manualSpent"+'"><span title="𝗜𝗻𝘀𝗲𝗿𝘁 𝘃𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱" class="editable" onclick="mMoney()">✏️ </span><span title="𝗩𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱:"class="mPaid"></span></span><br><span title="Sealed?"><div id="SLDPNG"></div><input id="'+gameRegions+"sealed"+'" type="checkbox" onclick="check_click(this.id)"></span><span id="sOwn"></span>&nbsp;<span id="'+gameRegions+"sealedSpent"+'"><span title="𝗜𝗻𝘀𝗲𝗿𝘁 𝘃𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱" class="editable" onclick="sMoney()">✏️ </span><span title="𝗩𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱:"class="sPaid"></span></span></div>';
+			}
+				
 		//} else if (Region.options[Region.selectedIndex].value == "ACC"){
 			//document.getElementById("container").innerHTML = '<div id="'+gameRegions+"cart"+'"><span title="Accessory?"><div id="ACCPNG"></div><input id="'+gameRegions+"cartridge"+'" type="checkbox" onclick="check_click(this.id)"></span><span id="cOwn"></span>&nbsp;<span id="'+gameRegions+"cartridgeSpent"+'"><span title="𝗜𝗻𝘀𝗲𝗿𝘁 𝘃𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱" class="editable" onclick="cMoney()">✏️ </span><span title="𝗩𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱:"class="cPaid"></span></span><br><span title="Box?"><div id="BOXPNG"></div><input id="'+gameRegions+"boxed"+'" type="checkbox" onclick="check_click(this.id)"></span><span id="bOwn"></span>&nbsp;<span id="'+gameRegions+"boxedSpent"+'"><span title="𝗜𝗻𝘀𝗲𝗿𝘁 𝘃𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱" class="editable" onclick="bMoney()">✏️ </span><span title="𝗩𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱:"class="bPaid"></span></span><br><span title="Manual?"><div id="MANPNG"></div><input id="'+gameRegions+"manual"+'" type="checkbox" onclick="check_click(this.id)"></span><span id="mOwn"></span>&nbsp;<span id="'+gameRegions+"manualSpent"+'"><span title="𝗜𝗻𝘀𝗲𝗿𝘁 𝘃𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱" class="editable" onclick="mMoney()">✏️ </span><span title="𝗩𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱:"class="mPaid"></span></span><br><span title="Sealed?"><div id="SLDPNG"></div><input id="'+gameRegions+"sealed"+'" type="checkbox" onclick="check_click(this.id)"></span><span id="sOwn"></span>&nbsp;<span id="'+gameRegions+"sealedSpent"+'"><span title="𝗜𝗻𝘀𝗲𝗿𝘁 𝘃𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱" class="editable" onclick="sMoney()">✏️ </span><span title="𝗩𝗮𝗹𝘂𝗲 𝗽𝗮𝗶𝗱:"class="sPaid"></span></span></div>';
 		} else {
@@ -1209,6 +1263,10 @@ function reply_click(clicked_id){
 	} else if (document.getElementById("Region").value == "PAD"){ //CONTROLLERS modded
 		document.getElementById("frametext").innerHTML = "<center><span id='subframeinfo'>"+gFeatures+"</span></center>";
 		document.documentElement.style.cssText = "--cOwn-content: ' Controller '";
+	} else if (document.getElementById("Region").value == "BKUP"){ //BKUP modded
+		document.getElementById("frametext").innerHTML = "<center><span id='subframeinfo'>"+gFeatures+"</span></center>";
+		document.documentElement.style.cssText = "--cOwn-content: ' Device '";
+		
 	//} else if (document.getElementById("Region").value == "ACC"){ //ACCESSORIES modded
 		//document.getElementById("frametext").innerHTML = "<center>ACCESSORY TEST</center>";
 		//document.documentElement.style.cssText = "--cOwn-content: ' Accessory '";	
@@ -1332,7 +1390,7 @@ function reply_click(clicked_id){
 			document.getElementById("description").innerHTML = "The " + gameTitle + " console was released by " + pubCo + " in " + gameRegions+ " on " + rDate + ".";
 		}
 	} else {
-		document.getElementById("description").innerHTML =  "'" + gameTitle + "' is a " + gamePlayers + gameGenre + " game published by " + pubCo + " in " + rDate+ ".<br><br>It received review scores of " + gameScore + "%, when it launched in " + gameRegions;
+		document.getElementById("description").innerHTML = "'" + gameTitle + "' is a " + gamePlayers + gameGenre + " game published by " + pubCo + " in " + rDate+ ".<br><br>It received review scores of " + gameScore + "%, when it launched in " + gameRegions;
 	}
 	if (document.getElementById("Region").value == "PAD") { //CONTROLLERS mod
 	//unreleased fixes
@@ -1348,6 +1406,16 @@ function reply_click(clicked_id){
 			document.getElementById("description").innerHTML = "The " + gameTitle + " was released by " + pubCo + " in " + gameRegions+ " on " + rDate + ".";
 		}	
 	}
+	if (document.getElementById("Region").value == "BKUP") {
+		if (frametitle.innerHTML.match(/EverDrive|64Drive|Neo Myth|SummerCart64/g)){
+			document.getElementById("description").innerHTML = "The " + gameTitle + " flashcart was released by " + pubCo + " in " + gameRegions+ " around " + rDate + ".";
+		} else {
+			document.getElementById("description").innerHTML = "The " + gameTitle + " device was released by " + pubCo + " in " + gameRegions+ " around " + rDate + ".";
+
+		}
+	}
+	
+	
 	///////////TRY A CATCH ALL APPROACHES:\\\\\\\\\\\\
 	//AUS logic: temp until all entered
 	if (gFeatures.includes("AUS sticker")){
@@ -1515,7 +1583,7 @@ function reply_click(clicked_id){
 		document.getElementById("thumbBB").style.height = "auto";
 		document.getElementById("thumbBB").style.width = "48%";
 	} else if (pReg === "NFR" || pReg === "ALTN" || pReg === "ANFR"){
-		document.getElementById("description").innerHTML =  "This was a sample cartridge sent out to retailers with demo kiosks set up.<br><br>Stores were instructed to destroy or return them after a specified period of use, making them very hard to obtain nowadays.";
+		document.getElementById("description").innerHTML = "This was a sample cartridge sent out to retailers with demo kiosks set up.<br><br>Stores were instructed to destroy or return them after a specified period of use, making them very hard to obtain nowadays.";
 		//Fix front/back cart image order (NOTE: use "thumbRC2" for NFR cart backs)
 		document.getElementById("thumbBB").src = '';		
 		//ISSUE: Turok 2 ALTN/Star Fox 64 ALTN etc not showing up in display, but BG image works fine.
@@ -1886,11 +1954,17 @@ function reply_click(clicked_id){
 		document.getElementById("thumbMA").style.width = "48%";	
 	} else if (frametitle.innerHTML === "Body Harvest M64"){
 		document.getElementById("description").innerHTML = "'"+gameTitle+"' re-released on "+rDate+" in conjunction with "+pubCo+" for ModRetro's M64 console.<br><br>Check out the official information and manual <a href='https://modretro.com/products/body-harvest' target='_blank'>HERE</a>"
-		document.getElementById("thumbMA").style.width = "48%";	} 
-	else if (frametitle.innerHTML === "Clay Fighter Sculptors Cut M64"){
+		document.getElementById("thumbMA").style.width = "48%";	
+	} else if (frametitle.innerHTML === "Clay Fighter Sculptors Cut M64"){
 		document.getElementById("description").innerHTML = "'"+gameTitle+"' re-released on "+rDate+" in conjunction with "+pubCo+" for ModRetro's M64 console.<br><br>Check out the official information and manual <a href='https://modretro.com/products/clayfighter-sculptors-cut' target='_blank'>HERE</a>"
 		document.getElementById("thumbMA").style.width = "48%";
-	} else if (frametitle.innerHTML === "Extreme-G Turbo Fusion M64"){
+	} else if (frametitle.innerHTML === "Driving Strikers 64 Ultimate Edition M64"){
+		document.getElementById("description").innerHTML = "'"+gameTitle+"' released on "+rDate+" in conjunction with "+pubCo+" for ModRetro's M64 console.<br><br>Check out the official information and manual <a href='https://modretro.com/products/driving-strikers-64' target='_blank'>HERE</a>"
+		document.getElementById("thumbMA").style.width = "48%";
+		} else if (frametitle.innerHTML === "Earthworm Jim 1 and 2 Double Dose O Dirt M64"){
+		document.getElementById("description").innerHTML = "'"+gameTitle+"' released on "+rDate+" in conjunction with "+pubCo+" for ModRetro's M64 console.<br><br>Check out the official information and manual <a href='https://modretro.com/products/earthworm-jim-1-2' target='_blank'>HERE</a>"
+		document.getElementById("thumbMA").style.width = "48%";
+		} else if (frametitle.innerHTML === "Extreme-G Turbo Fusion M64"){
 		document.getElementById("description").innerHTML = "'"+gameTitle+"' released on "+rDate+" in conjunction with "+pubCo+" for ModRetro's M64 console.<br><br>Check out the official information and manual <a href='https://modretro.com/products/extreme-g-turbo-fusion' target='_blank'>HERE</a>"
 		document.getElementById("thumbMA").style.width = "48%";
 	} else if (frametitle.innerHTML === "Xeno Crisis M64"){
@@ -2313,6 +2387,98 @@ function reply_click(clicked_id){
 			document.getElementById("thumbA3").src = 'Controllers/JUSCO 30th Anniversary.png';
 		}
 	}
+	
+	//BACK UP DEVICES/FLASHCARTS FORMATTING\\
+	if (Region.options[Region.selectedIndex].value == "BKUP"){
+
+		document.getElementById("thumbA1").style.width = "48%";
+		document.getElementById("thumbA1").style.height = "auto";
+		document.getElementById("thumbA2").style.width = "48%";
+		document.getElementById("thumbA2").style.height = "auto";		
+		document.getElementById("thumbA3").style.width = "48%";
+		document.getElementById("thumbA3").style.height = "auto";
+		
+		
+		document.getElementById("thumb").title = "𝗕𝗼𝘅 𝗔𝗿𝘁";
+		document.getElementById("thumbA1").title = "𝗗𝗲𝘃𝗶𝗰𝗲 𝗧𝗼𝗽";
+		document.getElementById("thumbA2").title = "𝗗𝗲𝘃𝗶𝗰𝗲 𝗕𝗼𝘁𝘁𝗼𝗺";
+		document.getElementById("thumbA2").title = "𝗗𝗲𝘃𝗶𝗰𝗲 𝗠𝗮𝗻𝘂𝗮𝗹";
+		
+		if (frametitle.innerHTML.match(/EverDrive|64Drive|Neo Myth|SummerCart64|N64 Cart/g)){
+			
+			document.getElementById("thumb").src = 'Devices/'+frametitle.innerHTML.slice(0, frametitle.innerHTML.lastIndexOf(" "))+'.png';
+
+				if (frametitle.innerHTML.match(/EverDrive 64 V2.5/g)){
+					document.getElementById("thumbA1").src = 'Accessories/EverDrive 64 V2.5 E A1.png';
+				} else if (frametitle.innerHTML.match(/EverDrive 64 X7/g)){
+					document.getElementById("thumbA1").src = 'Accessories/EverDrive 64 X7 E A1.png';
+				} else if (frametitle.innerHTML.match(/EverDrive 64 Pro/g)){
+					document.getElementById("thumbA1").src = 'Accessories/EverDrive 64 Pro E A1.png';
+				} else if (frametitle.innerHTML.match(/64Drive HW2/g)){
+					document.getElementById("thumbA1").src = 'Accessories/64Drive HW2 U A1.png';
+				} else if (frametitle.innerHTML.match(/64Drive HW1/g)){
+					document.getElementById("thumbA1").src = 'Accessories/64Drive HW1 U A1.png';
+				} else if (frametitle.innerHTML.match(/64Drive Beta/g)){
+					document.getElementById("thumbA1").src = 'Accessories/64Drive Beta U A1.png';
+				} else if (frametitle.innerHTML.match(/N64 Cart/g)){
+					document.getElementById("thumbA1").src = 'Accessories/N64 Cart TPO U A1.png';
+				} else if (frametitle.innerHTML.match(/SummerCart64/g)){
+					if (frametitle.innerHTML.match(/Phenom Mod/g)){
+					document.getElementById("thumbA1").src = 'Accessories/SummerCart64 Phenom Mod U A1.png';
+					} else {
+					 
+					}
+				}
+			
+			document.getElementById("thumbA1").title = "𝗗𝗲𝘃𝗶𝗰𝗲 𝗣𝗖𝗕";
+		
+		} else if (frametitle.innerHTML.match(/Mr Backup Z64/g)){
+			
+			document.getElementById("thumb").src = 'Devices/Boxes/Mr Backup Z64.png';
+			document.getElementById("thumbBB").src = 'Devices/Boxes/Mr Backup Z64 B.png';
+			document.getElementById("thumbA1").src = 'Devices/Mr Backup Z64 HW1.png';
+			document.getElementById("thumbA2").src = 'Devices/Mr Backup Z64 B.png';
+			document.getElementById("thumbA3").src = 'Manuals/Mr Backup Z64.png'; //not working....
+			
+		} else if (frametitle.innerHTML.match(/Tri-Star 64/g)){
+			
+			document.getElementById("thumb").src = 'Devices/Boxes/'+frametitle.innerHTML.slice(0, frametitle.innerHTML.lastIndexOf(" "))+'.png';
+			document.getElementById("thumbBB").src = 'Devices/Boxes/'+frametitle.innerHTML.slice(0, frametitle.innerHTML.lastIndexOf(" "))+' B.png';
+			document.getElementById("thumbA1").src = 'Devices/Tri-Star 64.png';
+			document.getElementById("thumbA2").src = 'Devices/Tri-Star 64 B.png';
+			
+		} else if (frametitle.innerHTML.match(/CD64/g)){
+			
+			if (frametitle.innerHTML.match(/Plus/g)){
+				document.getElementById("thumb").src = 'Devices/Boxes/CD64 Plus.png';
+				document.getElementById("thumbBB").src = 'Devices/Boxes/CD64 Plus B.png';
+				document.getElementById("thumbA1").src = 'Devices/CD64 Plus.png';
+				document.getElementById("thumbA2").src = 'Devices/CD64 Plus B.png';
+			} else {
+				document.getElementById("thumb").src = 'Devices/Boxes/CD64.png';
+				document.getElementById("thumbBB").src = 'Devices/Boxes/CD64 B.png';
+				document.getElementById("thumbA1").src = 'Devices/CD64.png';
+				document.getElementById("thumbA2").src = 'Devices/CD64 B.png';
+			}
+			
+		} else if (frametitle.innerHTML.match(/Doctor V64/g)){
+			
+			if (frametitle.innerHTML.match(/Jr/g)){
+
+			} else {
+			
+				document.getElementById("thumb").src = 'Devices/Boxes/'+frametitle.innerHTML.slice(0, frametitle.innerHTML.lastIndexOf(" "))+'.png';
+				document.getElementById("thumbBB").src = 'Devices/Boxes/'+frametitle.innerHTML.slice(0, frametitle.innerHTML.lastIndexOf(" "))+' B.png';
+				document.getElementById("thumbA1").src = 'Devices/'+frametitle.innerHTML.slice(0, frametitle.innerHTML.lastIndexOf(" "))+'.png';
+				document.getElementById("thumbA2").src = 'Devices/'+frametitle.innerHTML.slice(0, frametitle.innerHTML.lastIndexOf(" "))+' B.png';
+			
+			}
+			
+		}
+		
+		//alert('Devices/'+frametitle.innerHTML.slice(0, frametitle.innerHTML.lastIndexOf(" "))+'.png')
+		
+	}
 	//Poster - KEEP THIS IDEA OPEN
 	//document.getElementById("thumbP1").src = 'Poster/'+frametitle.innerHTML.slice(0, frametitle.innerHTML.length)+' P1.png';
 
@@ -2343,7 +2509,7 @@ function reply_click(clicked_id){
 	}
 	//GUIDES\\
 	let guideLinks = 'Guides/'+pReg+"/"+frametitle.innerHTML.slice(0, frametitle.innerHTML.lastIndexOf(" "))+"/"+frametitle.innerHTML.slice(0, frametitle.innerHTML.lastIndexOf(" ")+1)+'Links.txt';
-    document.getElementById("guideFrame").src = guideLinks;
+  document.getElementById("guideFrame").src = guideLinks;
 	const simgBox = document.getElementById("art");
 	
 	//CLEARS GUIDES\\
@@ -2415,14 +2581,14 @@ function reply_click(clicked_id){
 	myCollectionList.push([frametitle.innerHTML]);
 	
 	function multiDimensionalUnique(myCollectionList) {
-    var uniques = [];
-    var itemsFound = {};
-    for(var i = 0, l = myCollectionList.length; i < l; i++) {
-        var stringified = JSON.stringify(myCollectionList[i][0]);
-        if(itemsFound[stringified]) { continue; }
-        uniques.push(myCollectionList[i]);		
-        itemsFound[stringified] = true;
-    }
+  var uniques = [];
+  var itemsFound = {};
+  for(var i = 0, l = myCollectionList.length; i < l; i++) {
+    var stringified = JSON.stringify(myCollectionList[i][0]);
+    if(itemsFound[stringified]) { continue; }
+    uniques.push(myCollectionList[i]);		
+    itemsFound[stringified] = true;
+  }
 	myCollectionList.length = 0;
 	myCollectionList.splice(0, myCollectionList.length, ...uniques);
 	}
@@ -2531,7 +2697,7 @@ function check_click(clicked_id){
 			}
 			document.getElementById(clicked_id+"Spent").style.display = "inline-block";
 		}
-	   
+	  
 	} else if (!document.getElementById(clicked_id).checked){ //when unchecking
 		for (m = 0; m < myCollectionList.length; m++) {
 			if (myCollectionList[m][0] == document.getElementById("frametitle").innerHTML) {
@@ -2548,9 +2714,9 @@ function check_click(clicked_id){
 		
 		 ///////////////////////////////////////\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
 		//NEEDS FIXING FOR SINGLE ITEMS (Remute R64 or unboxed control pads for example)\\
-	   /////////////////////////////////////////\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+	  /////////////////////////////////////////\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
 		let ii = document.getElementById("frametitle").innerHTML;
-		if (ii.match(/NFR|IQUE|Remute R64|LodgeNet|DK64 Cont|Millennium 2000|100 Gold|1997 Prize|Desert Storm|Red Rain|Purple Forest|Chrome Leopard|Foxdata Bronze|Foxdata Electric|Foxdata Gold|Foxdata Chrome|1995|1994|Product Testing|Hyundai Comboy 64 Red|Hyundai Comboy 64 Grey/g)){
+		if (ii.match(/NFR|IQUE|Remute R64|LodgeNet|DK64 Cont|Millennium 2000|100 Gold|1997 Prize|Desert Storm|Red Rain|Purple Forest|Chrome Leopard|Foxdata Bronze|Foxdata Electric|Foxdata Gold|Foxdata Chrome|1995|1994|Product Testing|Hyundai Comboy 64 Red|Hyundai Comboy 64 Grey|EverDrive|SummerCart64| N64 Cart TPO|Mr Backup Z64|CD64|Doctor V64|N64 Myth/g)){
 		
 		//add all individual objects that fail to remove properly here
 		} else {
@@ -2583,11 +2749,11 @@ function prev() {
 	//try fix order - not working, adds extra clicks beteween imgzoomed items.
 	var presetOrder = ['thumb','thumbBB','thumbRC','thumbDI','thumbMA','thumbA1','thumbA2','thumbA3','thumbS1','thumbS2','thumbS3','thumbO1','thumbO2']; // needn't be hardcoded
 	function sortSpecial(arr) {
-	   var result = [], i, j;
-	   for (i = 0; i < presetOrder.length; i++)
-		  while (-1 != (j = arr.indexOf(presetOrder[i], arr)))
+	  var result = [], i, j;
+	  for (i = 0; i < presetOrder.length; i++)
+		 while (-1 != (j = arr.indexOf(presetOrder[i], arr)))
 			 result.push(arr.splice(j, 1)[0]);
-	   return result.concat(arr);
+	  return result.concat(arr);
 	}
 	thumbCarousel = sortSpecial(thumbCarousel);
 }
@@ -2604,11 +2770,11 @@ function next() {
 	//try fix order - not working, adds extra clicks beteween imgzoomed items.
 	var presetOrder = ['thumb','thumbBB','thumbRC','thumbDI','thumbMA','thumbA1','thumbA2','thumbA3','thumbS1','thumbS2','thumbS3','thumbO1','thumbO2']; // needn't be hardcoded
 	function sortSpecial(arr) {
-	   var result = [], i, j;
-	   for (i = 0; i < presetOrder.length; i++)
-		  while (-1 != (j = arr.indexOf(presetOrder[i], arr)))
+	  var result = [], i, j;
+	  for (i = 0; i < presetOrder.length; i++)
+		 while (-1 != (j = arr.indexOf(presetOrder[i], arr)))
 			 result.push(arr.splice(j, 1)[0]);
-	   return result.concat(arr);
+	  return result.concat(arr);
 	}
 	thumbCarousel = sortSpecial(thumbCarousel);
 }
@@ -2803,12 +2969,12 @@ document.getElementById("imgzoom").src = document.getElementById(clicked_id).src
 	//sort thumbCarousel into preferred order:
 	var presetOrder = ['thumb','thumbBB','thumbRC','thumbDI','thumbMA','thumbA1','thumbA2','thumbA3','thumbS1','thumbS2','thumbS3','thumbO1','thumbO2']; // needn't be hardcoded
 	function sortSpecial(arr) {
-	   var result = [],
-		   i, j;
-	   for (i = 0; i < presetOrder.length; i++)
-		  while (-1 != (j = arr.indexOf(presetOrder[i], arr)))
+	  var result = [],
+		  i, j;
+	  for (i = 0; i < presetOrder.length; i++)
+		 while (-1 != (j = arr.indexOf(presetOrder[i], arr)))
 			 result.push(arr.splice(j, 1)[0]);
-	   return result.concat(arr);
+	  return result.concat(arr);
 	}
 	thumbCarousel = sortSpecial(thumbCarousel);
 	//GUIDE LINKAGE
@@ -2850,11 +3016,11 @@ window.onload = function () {
 	//TO DO: fix start button displaying on ALL after reload
 	//After reload, grab currencies.
 	var reloading = sessionStorage.getItem("reloading");
-    if (reloading) {
+  if (reloading) {
 		cUnits = localStorage.getItem("cUnits");
 		gMoney = localStorage.getItem("gMoney");
-        sessionStorage.removeItem("reloading");
-    }
+    sessionStorage.removeItem("reloading");
+  }
 	localStorage.removeItem("customSource");
 	localStorage.removeItem("region");
 	var cfgSource = "";
@@ -2868,7 +3034,7 @@ window.onload = function () {
 		}
 	//NORMAL READ AND SPLIT HERE:
 	fetch(cfgSource)
-    .then(response => {
+  .then(response => {
 		return response.text();
 	})
 	.then(data => {
@@ -3025,7 +3191,7 @@ function PrintElem(elem){
 		regionString = document.getElementById("Region").options[document.getElementById("Region").selectedIndex].title;
 		var myToast = Toastify({text: 'Printing list: '+myNeedList.length+' required!', avatar: "Config/Images/N64.gif", duration: 5000}); myToast.showToast();
 		var mywindow = window.open('', 'PRINT', 'height=400,width=600');
-		mywindow.document.write('<html><head><title>' + document.title  + '</title>');
+		mywindow.document.write('<html><head><title>' + document.title + '</title>');
 		mywindow.document.write('</head><body >');
 		mywindow.document.write('<center><h1> 𝗡𝟲𝟰 '+regionString+' 𝗡𝗲𝗲𝗱 𝗟𝗶𝘀𝘁:</h1>');
 		mywindow.document.write('<h2>Just '+myNeedList.length+' more to go!</h2></center>');
@@ -3141,17 +3307,17 @@ function ineedthis() {
 }
 function gameLoop() {
 var gamepad = navigator.getGamepads()[0]; //controller 1
-    if (gamepad && gamepad.connected) {
+  if (gamepad && gamepad.connected) {
 	var axes = gamepad.axes;
 	for (var i in axes) {//ANALOGUE
-	    if (axes[i] != 0) { 
+	  if (axes[i] != 0) { 
 		//var myToast = Toastify({text: i + " : "+ axes[i], style: {background: 'rgb(50,153,0)'}, avatar: "Config/Images/N64.gif", close: true, duration: 5000}); myToast.showToast();
 		}
 		//retro-bit: L:0 -0 | R:0 0 | U:1 -0 | D:1 1
 	}
 	var buttons = gamepad.buttons;
 	for (var i in buttons) {//BUTTONS
-	    if (buttons[i].pressed == true) {
+	  if (buttons[i].pressed == true) {
 		//gamepad.vibrationActuator.playEffect('vibration', {startDelay: 0, duration: 5000, weakMagnitude: 0.5, strongMagnitude: 1});
 		var myToast = Toastify({className: "PopStyle", text: i, style: {background: 'rgb(50,153,0)'}, avatar: "Config/Images/N64.gif", close: true, duration: 5000}); myToast.showToast();
 		}
@@ -3177,8 +3343,8 @@ window.addEventListener("gamepadconnected", function(e) {
 	game_loop = setInterval(gameLoop, 70); //checks per second.
 });
 window.addEventListener("gamepaddisconnected", function(e) {
-    var myToast = Toastify({className: "PopStyle", text: " " + e.gamepad.id + " disconnected", style: {background: 'rgb(225,9,22)'}, avatar: "Config/Images/Pad.png", close: true, duration: 5000}); myToast.showToast();
-    clearInterval(game_loop);
+  var myToast = Toastify({className: "PopStyle", text: " " + e.gamepad.id + " disconnected", style: {background: 'rgb(225,9,22)'}, avatar: "Config/Images/Pad.png", close: true, duration: 5000}); myToast.showToast();
+  clearInterval(game_loop);
 });
 function copyToClippy() {
 	navigator.clipboard.writeText(frametitle.innerHTML);
@@ -3209,7 +3375,7 @@ function quickAddRemove() {
 	var speedrunpname = speedrungid.slice(speedrungid.lastIndexOf(" ")+1,speedrungid.length);
 	if (document.getElementById(speedrungid).checked){ //storing check marks
 	document.querySelectorAll('.addAll').forEach(function(el) {
-	   el.style.display = 'none';
+	  el.style.display = 'none';
 	});
 		myCollectionList.push([speedrungname]);
 		for (m = 0; m < myCollectionList.length; m++) {
@@ -3262,12 +3428,12 @@ function hideOverlay() {
 }
 function hideMyToasts() {
 	document.querySelectorAll('.PopStyle').forEach(function(el) {
-	   el.style.display = 'none';
+	  el.style.display = 'none';
 	});
 }
 function hideMyToastsV() {
 	document.querySelectorAll('.vlistpop').forEach(function(el) {
-	   el.style.display = 'none';
+	  el.style.display = 'none';
 	});
 }
 function addAll() {
@@ -3289,36 +3455,36 @@ if (localStorage.debug=="true"){
 function grabImage() {
 var imgDesc, iNum = "";
 fetch(imgzoom.src)
-  .then(response => response.blob())
-  .then(blob => {
-	  if (String(imgzoom.src).match(/Carts/gi)) {
-	  imgDesc = "Cartridge";
-	  } else if (String(imgzoom.src).match(/Covers/gi)) {
-	  imgDesc = "Cover Art";
-	  } else if (String(imgzoom.src).match(/Manuals/gi)) {
-	  imgDesc = "Manual";
-	  } else if (String(imgzoom.src).match(/Accessories/gi)) {
-	  iNum = imgzoom.src.slice(imgzoom.src.lastIndexOf("%20A")+3, imgzoom.src.lastIndexOf(".png"));
-	  imgDesc = "Accessory "+iNum;
-	  } else if (String(imgzoom.src).match(/Backs/gi)) {
-	  imgDesc = "Box Back";
-	  } else if (String(imgzoom.src).match(/Disk/gi)) {
-	  imgDesc = "Disk";
-	  } else if (String(imgzoom.src).match(/Operations/gi)) {
-	  iNum = imgzoom.src.slice(imgzoom.src.lastIndexOf("%20O")+3, imgzoom.src.lastIndexOf(".png"));
-	  imgDesc = "Operation Card "+iNum;
-	  } else if (String(imgzoom.src).match(/Guides/gi)) {
-	  iNum = imgzoom.src.slice(imgzoom.src.lastIndexOf("%20G")+3, imgzoom.src.lastIndexOf(".png"));
-	  imgDesc = "Guide " + iNum;
-	  }
-    const url = URL.createObjectURL(blob);
+ .then(response => response.blob())
+ .then(blob => {
+	 if (String(imgzoom.src).match(/Carts/gi)) {
+	 imgDesc = "Cartridge";
+	 } else if (String(imgzoom.src).match(/Covers/gi)) {
+	 imgDesc = "Cover Art";
+	 } else if (String(imgzoom.src).match(/Manuals/gi)) {
+	 imgDesc = "Manual";
+	 } else if (String(imgzoom.src).match(/Accessories/gi)) {
+	 iNum = imgzoom.src.slice(imgzoom.src.lastIndexOf("%20A")+3, imgzoom.src.lastIndexOf(".png"));
+	 imgDesc = "Accessory "+iNum;
+	 } else if (String(imgzoom.src).match(/Backs/gi)) {
+	 imgDesc = "Box Back";
+	 } else if (String(imgzoom.src).match(/Disk/gi)) {
+	 imgDesc = "Disk";
+	 } else if (String(imgzoom.src).match(/Operations/gi)) {
+	 iNum = imgzoom.src.slice(imgzoom.src.lastIndexOf("%20O")+3, imgzoom.src.lastIndexOf(".png"));
+	 imgDesc = "Operation Card "+iNum;
+	 } else if (String(imgzoom.src).match(/Guides/gi)) {
+	 iNum = imgzoom.src.slice(imgzoom.src.lastIndexOf("%20G")+3, imgzoom.src.lastIndexOf(".png"));
+	 imgDesc = "Guide " + iNum;
+	 }
+  const url = URL.createObjectURL(blob);
 	var b = document.createElement('a');
 	b.download = document.getElementById("frametitle").innerHTML+" "+imgDesc;
 	b.href = url; b.textContent = "";
 	document.body.appendChild(b);
 	b.click();
 	var myToast = Toastify({className: "PopStyle", text: document.getElementById("frametitle").innerHTML+" "+imgDesc+'.png downloaded', avatar: "Config/Images/N64.gif", close: true, duration: 5000}); myToast.showToast(); //make green
-  });
+ });
 }
 function themeSwap() {
 const themes = ["Ice Blue", "Fire Orange", "Midnight Blue", "Watermelon Red", "Jungle Green", "Smoke Grey", "Pokemon Blue", "Pokemon Orange", "Japan Boxart", "Extreme Green", "Accessible","RetroMod","3D Analogue"];
@@ -3335,7 +3501,7 @@ const themes = ["Ice Blue", "Fire Orange", "Midnight Blue", "Watermelon Red", "J
 	}
 	document.documentElement.setAttribute('data-theme', themes[tPos]);
 	localStorage.retroTheme = document.documentElement.getAttribute('data-theme');
-	var myToast = Toastify({className: "PopStyle", text: document.documentElement.getAttribute('data-theme')+" Theme Selected!", style:{background: 'rgb(0,0,0)'}, avatar: "Config/Images/N64.gif", gravity: "top",  close: true, position: "center", duration: 5000}); myToast.showToast();
+	var myToast = Toastify({className: "PopStyle", text: document.documentElement.getAttribute('data-theme')+" Theme Selected!", style:{background: 'rgb(0,0,0)'}, avatar: "Config/Images/N64.gif", gravity: "top", close: true, position: "center", duration: 5000}); myToast.showToast();
 }
 //When clicking the currency drop-down:
 function bureauDeChange() {
@@ -3460,10 +3626,10 @@ function readNdisplay() {
 spitFacts(); 
 document.getElementsByClassName('marquee-child')[0].addEventListener("animationiteration", function() {spitFacts();}, false);
 function keyPressHandler(e) {
-      var evtobj = window.event ? window.event : e;
-      if (evtobj.ctrlKey && evtobj.keyCode == 90) {
-		  alert("Ctrl+Z test")
-      }
+   var evtobj = window.event ? window.event : e;
+   if (evtobj.ctrlKey && evtobj.keyCode == 90) {
+		 alert("Ctrl+Z test")
+   }
 }
 window.addEventListener('keydown', keyPressHandler);
 function getBaseCur() {
@@ -3566,6 +3732,6 @@ $(document).ready( function() {
 <div id="bsky" onclick="window.open('https://bsky.app/profile/recollect64.bsky.social');" title="𝗥𝗲𝗖𝗼𝗹𝗹𝗲𝗰𝘁𝟲𝟰 𝗼𝗻 𝗕𝗹𝘂𝗲𝘀𝗸𝘆"></div>
 <div id="insta" onclick="window.open('https://www.instagram.com/recollect64/');" title="𝗥𝗲𝗖𝗼𝗹𝗹𝗲𝗰𝘁𝟲𝟰 𝗼𝗻 𝗜𝗻𝘀𝘁𝗮𝗴𝗿𝗮𝗺"></div>
 <!--img id="pussy" src="Config/Images/MEOW.png" class="pussy" onmouseover="myAudio = new Audio('Config/Sounds/Meow.wav');myAudio.volume = myVolume; myAudio.play();"/-->
-<div id="footer" class="footer"><span title="𝗖𝗼𝗻𝘁𝗮𝗰𝘁 𝗺𝗲: 𝘀𝗲𝗻𝗱 𝘀𝘂𝗴𝗴𝗲𝘀𝘁𝗶𝗼𝗻𝘀!" onclick="window.open('https://twitter.com/messages/compose?recipient_id=170775741');">DEFAULTDNB (APP VER: 4.0.11.03-1.2026)</span></div><!-- app.0.month.day.rev.year)-->
+<div id="footer" class="footer"><span title="𝗖𝗼𝗻𝘁𝗮𝗰𝘁 𝗺𝗲: 𝘀𝗲𝗻𝗱 𝘀𝘂𝗴𝗴𝗲𝘀𝘁𝗶𝗼𝗻𝘀!" onclick="window.open('https://twitter.com/messages/compose?recipient_id=170775741');">DEFAULTDNB (APP VER: 4.0.12.10-1.2026)</span></div><!-- app.0.month.day.rev.year)-->
 <img id="regNuke" title="𝗥𝗲𝘀𝗲𝘁 𝗥𝗲𝗴𝗶𝗼𝗻 𝗜𝗻𝗳𝗼" src="Config/Images/ZBUT.png" onmousedown="localStorage.removeItem('gMoney'); localStorage.removeItem('cUnits'); localStorage.removeItem('regKey'); localStorage.removeItem('retroTheme'); localStorage.removeItem('moneyKey'); document.getElementById('Region').scrollIntoView({behavior: 'auto' }); location.reload();"/>
 </html>
