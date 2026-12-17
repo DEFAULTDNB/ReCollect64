@@ -305,11 +305,17 @@ a .btn {
 	padding: 1px 2px;
 	font-size: small;
 }
-.new {
-	background: red;
+.artificial {
+	background-image: linear-gradient(to bottom, red, red);
 }
-.old {
-	background: green;
+.microsoft {
+	background-image: linear-gradient(to bottom, green, green);
+}
+.sony {
+	background-image: linear-gradient(to bottom, blue, blue);
+}
+.sega {
+	background-image: linear-gradient(to bottom, orange, orange);
 }
 .hot {
 	background-image: linear-gradient(to bottom, red, orange);
@@ -320,9 +326,7 @@ a .btn {
 .audio {
 	background-image: linear-gradient(to bottom, darkviolet, darkmagenta);
 }
-.artificial {
-	background-image: linear-gradient(to bottom, red, red);
-}
+
 .tech {
 	background-image: linear-gradient(to bottom, navy, cyan);
 }
@@ -716,14 +720,22 @@ button {
 	box-shadow: -0px 0px 0px 3px red;
 	border-radius: 10px;
 }
-.customIcon{
+.customIcon {
 	height: 30px;
 	width: auto;
 	--vertical-align: middle;
 	vertical-align: text-top;
 }
+.customNavIcon {
+	height: 18px;
+	width: auto;
+	--vertical-align: middle;
+	vertical-align: text-top;
+}
 
-
+.custNavPanel:hover .customNavIcon, .custNavPanel.hover .customNavIcon { 
+	filter: invert(1); 
+}
 .collapsible {
   background-color: #777;
   color: white;

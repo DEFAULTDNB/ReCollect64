@@ -1453,14 +1453,11 @@ var testName;
 		</div>
 	</div>
 
-    <a title="𝗜𝗡𝗙𝗢" onclick="alert('𝗚𝗥𝗘𝗘𝗧𝗭:\n\nCabanon, Derek Turtle Roe, Josette, LuigiBlood.\n\n𝗥𝗘𝗖𝗢𝗟𝗟𝗘𝗖𝗧𝟲𝟰 𝗗𝗢𝗘𝗦 𝗡𝗢𝗧 & 𝗪𝗜𝗟𝗟 𝗡𝗘𝗩𝗘𝗥 𝗛𝗢𝗦𝗧 𝗥𝗢𝗠𝗦');" style="float:right"><i class="fa-solid fa-circle-info"></i></a>
-    
+    <a title="???" id="???" class="custNavPanel" style="float:right"><img src="Config/Images/CustomIcons/Q.png" class="customNavIcon"/></a>
+	<a title="𝗜𝗡𝗙𝗢" onclick="alert('𝗚𝗥𝗘𝗘𝗧𝗭:\n\nCabanon, Derek Turtle Roe, Josette, LuigiBlood.\n\n𝗥𝗘𝗖𝗢𝗟𝗟𝗘𝗖𝗧𝟲𝟰 𝗗𝗢𝗘𝗦 𝗡𝗢𝗧 & 𝗪𝗜𝗟𝗟 𝗡𝗘𝗩𝗘𝗥 𝗛𝗢𝗦𝗧 𝗥𝗢𝗠𝗦');" style="float:right"><i class="fa-solid fa-circle-info"></i></a>
 	<!--a title="𝗗𝗢𝗡𝗔𝗧𝗘" onclick="alert('Donate?');" style="float:right"><i class="fa-solid fa-dollar-sign"></i></a-->
-    
 	<a title="𝗖𝗢𝗡𝗧𝗔𝗖𝗧" href="mailto:recollect64official@gmail.com" style="float:right"><i class="fa-solid fa-paper-plane"></i></a>
-	
 	<a title="𝗦𝗘𝗔𝗥𝗖𝗛" onclick="keywordSearch();" style="float:right"><i class="fa-solid fa-magnifying-glass"></i></a>
-	
 </div>
 <script>
 	function keywordSearch() {
@@ -1486,21 +1483,20 @@ var testName;
 			}
 		$(function(){$('#content-placeholder').load('results.html');}); gototop();
 	}
-	
-	document.getElementById('blankbar').addEventListener('contextmenu', function (event) {
+	document.getElementById('???').addEventListener('mousedown', function (event) {
     event.preventDefault();
 	var element = event.currentTarget;
     element.clicks = (element.clicks || 0) + 1;
-    if (element.clicks > 6){
+    if (element.clicks > 9){
 	element.clicks = 0;
-	let choice = prompt("What do you want?", "");
+	let choice = prompt("What do you want???", "");
 		if (choice.match(/slop/gi)) {
 			alert("Displaying slop");
 			document.getElementById("RECOMPSAI").style = "block";
 			document.getElementById("PCNATIVEAI").style = "block";
+			document.getElementById("WEB").style = "block";
 			RECOMPSAI.scrollIntoView({behavior: 'auto', block: 'center', inline: 'center'});
 		}
-		
 	}
 	});
 //Get ClickContent and Fix Middle Click Events\\
