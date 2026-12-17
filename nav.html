@@ -181,7 +181,8 @@ var testName;
 				
 				<div class="subsubsubnav">
 					<div class="subsubsubnavbtn" title="𝗖𝗟𝗜𝗖𝗞 𝗙𝗢𝗥 𝗥𝗢𝗨𝗡𝗗𝗨𝗣" onclick="$(function(){$('#content-placeholder').load('Blog/Roundup/2026/DECFEATURES.html');}); gototop();">DEC</div>
-						<div class="subsubsubnav-content">
+						<div class="subsubsubnav-content splitcols">
+							<a onmouseup="reply_click(this.onclick);" onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/RTYIUpdates/b455.html');}); gototop();">RTYI Multiplayer Mode</a>
 							<a onmouseup="reply_click(this.onclick);" onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/Misc/b454.html');}); gototop();">MK64 Amped Up Battle Mode</a>
 							<a onmouseup="reply_click(this.onclick);" onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/Misc/b453.html');}); gototop();">DK64 DC Port WIP</a>
 							<a onmouseup="reply_click(this.onclick);" onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/TimsWorld/b452.html');}); gototop();">New Conker 64 Gameplay</a>
@@ -190,6 +191,7 @@ var testName;
 							<a onmouseup="reply_click(this.onclick);" onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/NFLBlitz2027/b449.html');}); gototop();">NFL Blitz 2027 Released</a>
 							<a onmouseup="reply_click(this.onclick);" onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/N64DevJam2026/b448.html');}); gototop();">N64DevJam 2026 Announced</a>
 							<a onmouseup="reply_click(this.onclick);" onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/Zelda64Reprise/b447.html');}); gototop();">Zelda 64: Reprise WIP</a>
+							<a>_</a>
 						</div>
 					</div>
 				
@@ -1453,7 +1455,7 @@ var testName;
 		</div>
 	</div>
 
-    <a title="???" id="???" class="custNavPanel" style="float:right"><img src="Config/Images/CustomIcons/Q.png" class="customNavIcon"/></a>
+    <a title="𝗕𝟬𝟬𝗣" id="???" class="custNavPanel" style="float:right"><img src="Config/Images/CustomIcons/Q.png" class="customNavIcon"/></a>
 	<a title="𝗜𝗡𝗙𝗢" onclick="alert('𝗚𝗥𝗘𝗘𝗧𝗭:\n\nCabanon, Derek Turtle Roe, Josette, LuigiBlood.\n\n𝗥𝗘𝗖𝗢𝗟𝗟𝗘𝗖𝗧𝟲𝟰 𝗗𝗢𝗘𝗦 𝗡𝗢𝗧 & 𝗪𝗜𝗟𝗟 𝗡𝗘𝗩𝗘𝗥 𝗛𝗢𝗦𝗧 𝗥𝗢𝗠𝗦');" style="float:right"><i class="fa-solid fa-circle-info"></i></a>
 	<!--a title="𝗗𝗢𝗡𝗔𝗧𝗘" onclick="alert('Donate?');" style="float:right"><i class="fa-solid fa-dollar-sign"></i></a-->
 	<a title="𝗖𝗢𝗡𝗧𝗔𝗖𝗧" href="mailto:recollect64official@gmail.com" style="float:right"><i class="fa-solid fa-paper-plane"></i></a>
@@ -1483,6 +1485,7 @@ var testName;
 			}
 		$(function(){$('#content-placeholder').load('results.html');}); gototop();
 	}
+	
 	document.getElementById('???').addEventListener('mousedown', function (event) {
     event.preventDefault();
 	var element = event.currentTarget;
@@ -1492,10 +1495,13 @@ var testName;
 	let choice = prompt("What do you want???", "");
 		if (choice.match(/slop/gi)) {
 			alert("Displaying slop");
-			document.getElementById("RECOMPSAI").style = "block";
-			document.getElementById("PCNATIVEAI").style = "block";
-			document.getElementById("WEB").style = "block";
-			RECOMPSAI.scrollIntoView({behavior: 'auto', block: 'center', inline: 'center'});
+			
+			//make a global toggle?
+			
+			var testClassAI = document.querySelectorAll(".SLOP");
+			for (var i = 0; i < testClassAI.length; i++) {
+				testClassAI[i].style = "display:block";
+			}
 		}
 	}
 	});

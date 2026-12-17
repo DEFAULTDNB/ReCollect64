@@ -40,6 +40,16 @@
 <div class="row" id="postlinkscheck">
 	<div id="latest" class="leftcolumn">
 	
+	<div id="b455" class="card" data-keywords="Return to Yoshis Island Demo Super Mario 64 SM64 ROM Hack Kaze Emanuar Updated">
+		<h2><span class="badge tech"><i class="fa-solid fa-pen-to-square"></i></span> <span class="title">Return to Yoshi's Island Updates!</span></h2>
+		<h5 class="subtitle">Kaze Adds 2-Player! ~ Dec 17, 2025</h5>
+		<div class="bgBanner" style="border: 2px solid black; background: radial-gradient(circle,rgba(0, 126, 138, 1) 0%, rgba(14, 0, 48, 1) 51%);"><img decoding='async' role='presentation' loading='lazy' src="Blog/Features/2026/RTYIUpdates/0.png" alt="RTYI26" class="center"/></div>
+		<p>Progressing nicely, the new multiplayer feature looks superb!</p>
+		<span class="alignright">
+		<a title="𝗥𝗘𝗔𝗗 𝗔𝗥𝗧𝗜𝗖𝗟𝗘" class="btn" onmousedown="WhichButton(event);" onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/RTYIUpdates/b455.html');}); gototop();">MORE <i class="fa-solid fa-chevron-right"></i></a>
+		</span>
+	</div>
+	
 	<div id="b454" class="card" data-keywords="Mario Kart 64 Amped Up V3.30 Litronom Battle Mode Zelda Costumes">
 		<h2><span class="badge tech"><i class="fa-solid fa-pen-to-square"></i></span> <span class="title">MK64 Amped Up Adds Battle Mode!</span></h2>
 		<h5 class="subtitle">Update V3.30 By Litronom ~ Dec 16, 2026</h5>
@@ -7228,7 +7238,7 @@
 			</div>
 		</div>
 		
-		<div id="RECOMPSAI" class="rcard" style="display: none">
+		<div id="RECOMPSAI" class="rcard SLOP" style="display:none">
 			<button class="badge artificial collapsible"><span class="rtitle"><img src="Config/Images/CustomIcons/AILAPTOP.png" class="customIcon"/> RECOMPS</span></button>
 			<div class="content">
 			<p> </p>
@@ -7537,7 +7547,7 @@
 			</div>
 		</div>
 		
-		<div id="PCNATIVEAI" class="rcard" style="display:none">
+		<div id="PCNATIVEAI" class="rcard SLOP" style="display:none">
 			<button class="badge artificial collapsible"><span class="rtitle"><img src="Config/Images/CustomIcons/AI.png" class="customIcon"/> PC PORTS</span></button>
 			<div class="content">
 			<p> </p>
@@ -7557,7 +7567,7 @@
 			</div>
 		</div>
 		
-		<div id="WEB" class="rcard" style="display:none">
+		<div id="WEB" class="rcard SLOP" style="display:none">
 			<button class="badge artificial collapsible"><span class="rtitle"><img src="Config/Images/CustomIcons/AIWEB.png" class="customIcon"/> WEB PORTS</span></button>
 			<div class="content">
 			<p> </p>
@@ -7941,13 +7951,14 @@
 		
 		<div class="rcard">
 		<div class="badge audio"><span class="rtitle"><i class="fa-solid fa-circle-info"></i> SITE INFO</span></div><center>
-		<p>Version: 26.1130</p>
+		<p>Version: 26.1217</p>
 		</div>
 	</div>
 	
 	<script>
-	//Limit feed to 10 cards
+	//Hide all article cards at first
 	$('div[class^="card"]').hide();
+	//Limit feed to 10 cards
 	$(function(){
 	$('div[class^="card"]').slice(0, 10).show();
 		$("#load").click(function(e){
@@ -7956,6 +7967,7 @@
 				if($('div[class^="card"]:hidden').length == 0){
 					alert("All Articles Loaded!");
 				}
+				document.getElementById("a1").style.display = "none";
 		});
 	});
 	
