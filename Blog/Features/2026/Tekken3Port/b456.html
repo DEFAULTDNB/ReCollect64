@@ -1,0 +1,45 @@
+<div id="b456" class="card" data-keywords="Cartridge Forge Tekken 3 N64 Port">
+	<h2><span class="badge tech"><i class="fa-solid fa-pen-to-square"></i></span> <span class="title">Tekken 3 N64 Port WIP</span></h2>
+	<h5 class="subtitle">By Cartridge Forge ~ Dec 18, 2025</h5>
+	<div class="bgChat" style="background-image:url('Blog/Features/2026/Tekken3Port/0.png'); background-position: center; image-rendering: smooth;"><div class="overlaytext">Tekken 3 N64 Port WIP</div></div>
+	<h4>Fight or Flight (of Fancy)</h4>
+	<div class="titleUnderline"></div>
+	<p>When the PlayStation first released in 1994 and having come directly from the SNES, it was my first taste of 3D gaming, and demo discs that contained playable levels from <i>Battle Arena Toshinden</i> and <i>Tekken</i> (to name but a few) got me excited for fully three-dimensional fighting.</p>
+	<p><i>Tekken</i> in particular always captured my interest because it felt 1:1. Each button represented a hand or foot, and the feel of the game was progressive and innovative. Following the series, I remember purchasing <i>Tekken 3</i> just after the release of the N64 and thinking that this was the pinnacle of the series and that the N64 was surely bound to get a 3D fighter with as much content and attitude, right?</p>
+	<p>Some 29 years later, we are seeing ports of all sorts of games to the N64. From <i>Alien 3: The Gun</i> to <i>Metal Slug</i> and <i>Super Puzzle Fighter</i> to <i>Street Fighter Zero 3</i>, the Nintendo 64 is experiencing an AI-powered renaissance in terms of genres it was lacking during its retail era.</p>
+	<p><a href="https://x.com/yoshinokentarou/status/2133506038653690089">Renpou recently posted that a port of <i>Tekken 3</i> was in progress for the N64</a>, and I could not help but give it a look, even if it would turn out to be vibe-coded or not. The net result is that a Brazilian-based developer known as Cartridge Forge is indeed porting, and effectively demastering, the full <i>Tekken 3</i> experience to fit within the confines of the N64's rendering pipeline and its tight RAM and ROM restrictions, but rather impressively, the feat is being done with as little compromise to quality as possible. Check out the current progress below:</p>
+	<center>
+		<iframe id="1" class="video" src="https://www.youtube.com/embed/eMfRituG7SU"></iframe>
+	</center>	
+	<center>
+		<iframe id="2" class="video" src="https://www.youtube.com/embed/M_YMnqbkIdU"></iframe>
+	</center>
+	<br>	
+	<h4>Iron Fisted & AI-Assisted (Probably)</h4>
+	<div class="titleUnderline"></div>
+	<p>Impressively featuring 21 fighters, 15 stages and running at a silky 60 FPS with a 480i resolution (maximum), the port will require an expansion pak on real hardware and has on-the-fly dynamic resolution switching so that you can glean the best visual clarity for your setup, without needing to reboot or disturb your play session.</p>
+	<p>Given the AI voice-over and the AI thumbnails on the presentation videos, as well as the fact no complete decompilation exists for <i>Tekken 3</i> yet, I'm going to have to assume that this is a heavily AI-assisted project, which is a shame, because the idea of this particular game coming to my favourite console of all time would be all the sweeter were it human-made in an era that is increasingly dominated by low-effort AI ports. Let's just hope that the quality will exceed expectations and provide us a way to finally enjoy a universally acclaimed 3D fighting title on our 64-bit consoles.</p>
+	<p>While no code is available and no playable build has been made public, I am, for one reason or another, looking forward to giving this one a go, probably more due to morbid curiosity than anything else.</p>
+	<div class="container">
+	&nbsp;<i class="fa-solid fa-quote-left"></i> 
+	<p><b>TECHNICAL OVERVIEW (HOW IT WORKS)</b></p>
+	<p>• Engine & Toolchain: Native Nintendo 64 ROM (~23.3 MB .z64, Expansion Pak 8 MB required), built in C using + tiny3d (t3d) with custom gltf_to_t3d patches (FNV-1a hashing & meshoptimizer vertex-cache optimization).</p>
+	<p>• Framerate & Resolution: Locked 60 FPS using native N64 VBlank timing (no busy-wait spin-loops). Features a live resolution switcher right in the Pause menu — from 264x200p and 320x240p up to 424x320i, 480x360i, 560x420i, and 640x480i (with automatic N64 VI resampling below 320px).</p>
+	<p>• Full Roster & Movesets: All 21 fighters playable with complete movesets and real-time 60 FPS skeletal pose decoding (21–24 bones per fighter, delta/spline decompression streamed on demand into RAM).</p>
+	<p>• Authentic Combat Kernel: Real frame data (startup, active, recovery, High/Mid/Low hit levels, hitstun/blockstun), per-bone collision detection (14 vertical hurtbox cylinders on live skeleton bones, 8 body separation spheres, weapon hit points), air juggles, OTG, wake-up kicks, Counter-Hit, and branch-list AI.</p>
+	<p>• N64 RSP / RDP / TMEM Optimizations:</p>
+  	<p>– All 15 3D stages baked into 192-triangle 3D cylinders (2048x192 panoramas tiled into 64x64 CI4 TMEM-friendly chunks with 6-plane frustum culling) + 72-triangle 3D floors with Z-buffer disabled on stage geometry.</p>
+  	<p>– Fighters textured in 64x64 CI4 paletted tiles with hardware backface culling and alpha-cutout clustering.</p>
+  	<p>– Real-time articulated 3D ground shadows projected from live skeleton bones using RDP hardware z-override (uniform translucency, zero double-blending).</p>
+  	<p>– 480i 2D HUD rendered via RDP COPY mode (4 px/clock) and TMEM-safe 32x32 RGBA16 hit/block sparks.</p>
+	<p>• Audio Pipeline: 22.05 kHz 4-bit VADPCM audio streamed straight from ROM (~0.04 ms CPU overhead), including 18 OST tracks, announcer calls, classic SFX, and fighter voice clips.</p>
+	<p>• Modes & Extras: Full 10-stage Arcade Mode (Heihachi → Ogre → True Ogre), VS Mode, Practice Mode, authentic Embu attract intro, Demo Fights, Ranking screens, and slow-motion Post-K.O. Replay with sub-frame skeletal interpolation.</p>
+	<p></p>
+	<p><b>This is still an early build under active development — let us know what you'd like to see tested next (including real N64 hardware tests, specific fighters, or deeper technical devlogs)!</b></p>
+	<i class="fa-solid fa-quote-right"></i>
+	</div>
+	<p>Notably, the game was worked into a prototype within just three days, and just a couple of days after the announcement they are already working on a <a href="https://www.youtube.com/watch?v=345ZXaCFcxw">Final Fantasy VII port for the N64</a>. I'm not entirely sure why they aren't focussing all of their energy into completing the <i>Tekken 3</i> project first. Hopefully this is not another red flag trait of AI development trends, because I have witnessed very similar patterns from other AI-assisted developers in recent months.</p>
+	<p>Here's hoping <i>Tekken 3</i> turns out great because I love the game and I love to see playable, polished and completed N64 homebrew.</p>
+	<p class="subtitle"><i class="fa-brands fa-youtube"></i>&nbsp;<a href="https://www.youtube.com/@CartridgeForge">Cartridge Forge YouTube</a></p>
+	<p class="subtitle"><i class="fa-regular fa-envelope"></i>&nbsp;<a href="mailto:recollect64official@gmail.com">Have an upcoming N64-related project? Drop me a DM!</a></p>
+</div>
