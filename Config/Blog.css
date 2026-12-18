@@ -731,6 +731,11 @@ button {
 	width: auto;
 	--vertical-align: middle;
 	vertical-align: text-top;
+	-khtml-user-select: none;
+    -o-user-select: none;
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    user-select: none;
 }
 
 .custNavPanel:hover .customNavIcon, .custNavPanel.hover .customNavIcon { 

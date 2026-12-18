@@ -1486,7 +1486,11 @@ var testName;
 		$(function(){$('#content-placeholder').load('results.html');}); gototop();
 	}
 	
-	document.getElementById('???').addEventListener('mousedown', function (event) {
+	//document.getElementById('???').addEventListener("click", () => {
+		//alert("Clicked by any device");
+	//});
+	
+	document.getElementById('???').addEventListener('click', function (event) {
     event.preventDefault();
 	var element = event.currentTarget;
     element.clicks = (element.clicks || 0) + 1;
@@ -1496,7 +1500,7 @@ var testName;
 		if (choice.match(/slop/gi)) {
 			alert("Displaying slop");
 			
-			//make a global toggle?
+			//make a global toggle to hide all (articles/tabs) within this category?
 			
 			var testClassAI = document.querySelectorAll(".SLOP");
 			for (var i = 0; i < testClassAI.length; i++) {
@@ -1506,25 +1510,32 @@ var testName;
 	}
 	});
 //Get ClickContent and Fix Middle Click Events\\
-function blockMiddleClick(e) {
-  if (e.button === 1 && e.target.closest('.subsubsubnav-content')|| e.button === 1 && e.target.closest('.subnav-content')) {
-    e.preventDefault();
-    e.stopPropagation();
-  }
-}
+var middleButton = false;
 document.addEventListener('mousedown', blockMiddleClick, true);
 document.addEventListener('auxclick', blockMiddleClick, true);
+function blockMiddleClick(e) {
+  if (e.button === 1 && e.target.closest('.subsubsubnav-content')|| e.button === 1 && e.target.closest('.subnav-content')) {
+    middleButton = true;
+	e.preventDefault();
+    e.stopPropagation();
+  } else {
+	middleButton = false;
+  }
+}
 var ClCt;
 function reply_click(CC) {
+	if (middleButton == true) {
 	ClCt = CC.toString();
 		if (ClCt.match(/Avatars|History|Scores/gi)){
 			alert("Not working for these links yet.")
 		} else {
 			ClCt = ClCt.slice( ClCt.lastIndexOf("/")+1, ClCt.indexOf(".html") );
 			window.open("https://defaultdnb.github.io/ReCollect64/blog.html"+"#"+ClCt);
-		}
+		}		
+	} else if (middleButton = false) {
+	}
+	middleButton == false;
 }
-//issue: still triggering on left or right click too.
 </script>
 </body>
 </html>
