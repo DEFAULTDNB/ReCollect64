@@ -785,20 +785,23 @@ myCount = 0;
 			if (gTitle.includes("Super Mario 64")){
 				document.getElementById(coverFlow[i]).setAttribute('onerror', 'this.src="Thumbs/PCU/'+gTitle+' E PCU.jpg"');
 			} else if (gTitle.includes("Mario Kart 64")){
-				document.getElementById(coverFlow[i]).setAttribute('onerror', 'this.src="Thumbs/PCU/'+gTitle+' E PCU.jpg"');
+				document.getElementById(coverFlow[i]).setAttribute('onerror', 'this.src="Thumbs/U/'+gTitle+' U.jpg"');
 
 			} else {
 				document.getElementById(coverFlow[i]).setAttribute('onerror', 'this.src="Thumbs/U/'+gTitle+' U.jpg"');
 			}
 		} else if (lines[info].match("REGION=ALTD ")){		
 			document.getElementById(coverFlow[i]).setAttribute('onerror', 'this.src="Thumbs/D/'+gTitle+' D.jpg"');
+		
 		} else if (lines[info].match("REGION=ALTC ")){
+			
 			if (gTitle.includes("GoldenEye 007")){
 				document.getElementById(coverFlow[i]).setAttribute('onerror', 'this.src="Thumbs/PCU/'+gTitle+' PCU.jpg"');
-			} else {
-				document.getElementById(coverFlow[i]).setAttribute('onerror', 'this.src="Thumbs/U/'+gTitle+' U.jpg"');
+			} else if (gTitle.includes("Mario Kart 64")){
+				document.getElementById(coverFlow[i]).setAttribute('onerror', 'this.src="Thumbs/PCU/'+gTitle+' E PCU.jpg"');
 			}
-		} else if (lines[info].match("REGION=PCU ")||lines[info].match("REGION=ALTU ")||lines[info].match("REGION=CAN ")||lines[info].match("REGION=ALTC ")||lines[info].match("REGION=MSA ")||lines[info].match("REGION=HK ")||lines[info].match("REGION=UV1 ")||lines[info].match("REGION=UV2 ")||lines[info].match("REGION=UV3 ")||lines[info].match("REGION=KO ")){
+			
+		} else if (lines[info].match("REGION=PCU ")||lines[info].match("REGION=ALTU ")||lines[info].match("REGION=CAN ")||lines[info].match("REGION=MSA ")||lines[info].match("REGION=HK ")||lines[info].match("REGION=UV1 ")||lines[info].match("REGION=UV2 ")||lines[info].match("REGION=UV3 ")||lines[info].match("REGION=KO ")){
 			document.getElementById(coverFlow[i]).setAttribute('onerror', 'this.src="Thumbs/U/'+gTitle+' U.jpg"');
 			if (gTitle.includes("Hyundai Comboy 64")){
 				document.getElementById(coverFlow[i]).style.width = "230px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.top = "25px";
@@ -1704,6 +1707,8 @@ function reply_click(clicked_id){
 		} else if (frametitle.innerHTML === "GoldenEye 007 ALTC"){
 			document.getElementById("thumbRC").src = 'Carts/PCU/'+frametitle.innerHTML.slice(0, frametitle.innerHTML.lastIndexOf(" ")+1)+'PCU.png';
 			document.getElementById("thumbBB").src = 'Backs/PCU/'+frametitle.innerHTML.slice(0, frametitle.innerHTML.lastIndexOf(" ")+1)+'PCU.png';
+		
+			
 		} else if (frametitle.innerHTML === "The Legend of Zelda Ocarina of Time PCU"){
 			document.getElementById("thumbMA").src = 'Manuals/U/'+frametitle.innerHTML.slice(0, frametitle.innerHTML.lastIndexOf(" ")+1)+'U.png';
 		} else if (frametitle.innerHTML === "The Legend of Zelda Ocarina of Time CAN"){
@@ -1744,6 +1749,9 @@ function reply_click(clicked_id){
 			document.getElementById("thumbRC").src = 'Carts/UV1/'+frametitle.innerHTML.slice(0, frametitle.innerHTML.lastIndexOf(" ")+1)+'UV1.png';
 			document.getElementById("thumbMA").src = 'Manuals/UV1/'+frametitle.innerHTML.slice(0, frametitle.innerHTML.lastIndexOf(" ")+1)+'UV1.png';
 			document.getElementById("thumbBB").src = 'Backs/U/'+frametitle.innerHTML.slice(0, frametitle.innerHTML.lastIndexOf(" ")+1)+'U.png';
+		
+
+		
 		}
 	} else if (gCode.includes("USA")) {
 		if (gFeatures.includes("Grey cart")){//colour cart fix
@@ -1879,8 +1887,12 @@ function reply_click(clicked_id){
 		document.getElementById("thumbBB").src = 'Backs/PCU/Mario Kart 64 E PCU.png';
 		document.getElementById("thumbRC").src = 'Carts/PCU/Mario Kart 64 E PCU.png';
 	} else if (frametitle.innerHTML === "Mario Kart 64 CAN"){
-		document.getElementById("thumbMA").src = 'Manuals/ALTC/Mario Kart 64 ALTC.png';
+		document.getElementById("thumbMA").src = 'Manuals/CAN/Mario Kart 64 CAN.png';
 		document.getElementById("thumbBB").src = 'Backs/U/Mario Kart 64 U.png';
+		document.getElementById("thumbRC").src = 'Carts/U/Mario Kart 64 U.png';
+	} else if (frametitle.innerHTML === "Mario Kart 64 ALTC"){
+		document.getElementById("thumbMA").src = 'Manuals/ALTC/Mario Kart 64 ALTC.png';
+		document.getElementById("thumbBB").src = 'Backs/PCU/Mario Kart 64 E PCU.png';
 		document.getElementById("thumbRC").src = 'Carts/PCU/Mario Kart 64 E PCU.png';
 	} else if (frametitle.innerHTML === "Super Mario 64 E PCU"){
 		document.getElementById("thumbMA").src = 'Manuals/UV1/Super Mario 64 UV1.png';
@@ -3732,6 +3744,6 @@ $(document).ready( function() {
 <div id="bsky" onclick="window.open('https://bsky.app/profile/recollect64.bsky.social');" title="𝗥𝗲𝗖𝗼𝗹𝗹𝗲𝗰𝘁𝟲𝟰 𝗼𝗻 𝗕𝗹𝘂𝗲𝘀𝗸𝘆"></div>
 <div id="insta" onclick="window.open('https://www.instagram.com/recollect64/');" title="𝗥𝗲𝗖𝗼𝗹𝗹𝗲𝗰𝘁𝟲𝟰 𝗼𝗻 𝗜𝗻𝘀𝘁𝗮𝗴𝗿𝗮𝗺"></div>
 <!--img id="pussy" src="Config/Images/MEOW.png" class="pussy" onmouseover="myAudio = new Audio('Config/Sounds/Meow.wav');myAudio.volume = myVolume; myAudio.play();"/-->
-<div id="footer" class="footer"><span title="𝗖𝗼𝗻𝘁𝗮𝗰𝘁 𝗺𝗲: 𝘀𝗲𝗻𝗱 𝘀𝘂𝗴𝗴𝗲𝘀𝘁𝗶𝗼𝗻𝘀!" onclick="window.open('https://twitter.com/messages/compose?recipient_id=170775741');">DEFAULTDNB (APP VER: 4.0.12.10-1.2026)</span></div><!-- app.0.month.day.rev.year)-->
+<div id="footer" class="footer"><span title="𝗖𝗼𝗻𝘁𝗮𝗰𝘁 𝗺𝗲: 𝘀𝗲𝗻𝗱 𝘀𝘂𝗴𝗴𝗲𝘀𝘁𝗶𝗼𝗻𝘀!" onclick="window.open('https://twitter.com/messages/compose?recipient_id=170775741');">DEFAULTDNB (APP VER: 4.0.12.19-1.2026)</span></div><!-- app.0.month.day.rev.year)-->
 <img id="regNuke" title="𝗥𝗲𝘀𝗲𝘁 𝗥𝗲𝗴𝗶𝗼𝗻 𝗜𝗻𝗳𝗼" src="Config/Images/ZBUT.png" onmousedown="localStorage.removeItem('gMoney'); localStorage.removeItem('cUnits'); localStorage.removeItem('regKey'); localStorage.removeItem('retroTheme'); localStorage.removeItem('moneyKey'); document.getElementById('Region').scrollIntoView({behavior: 'auto' }); location.reload();"/>
 </html>
