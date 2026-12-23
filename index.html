@@ -1001,7 +1001,7 @@ myCount = 0;
 			if (gTitle.match(/Foxdata|LodgeNet|Nintendo Power|1994|1995|Hyundai|1997 Prize|Product Testing|M64/g)) {
 				document.getElementById(coverFlow[i]).setAttribute('src', "Controllers/"+gTitle+".png");
 				document.getElementById(coverFlow[i]).style.width = "170px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.left = "35px"; document.getElementById(coverFlow[i]).style.top = "10px";
-			} else if (gTitle.match(/Metallic Blue|Metallic Green|Metallic Grey|Pearl Purple/g)) { //Temp ASCII fix.
+			} else if (gTitle.match(/Metallic Blue|Metallic Grey|Pearl Purple/g)) { //Temp ASCII fix.
 				document.getElementById(coverFlow[i]).setAttribute('src', "Controllers/"+gTitle.slice(0, gTitle.indexOf("Controller")-1)+".png");
 				document.getElementById(coverFlow[i]).style.width = "170px"; document.getElementById(coverFlow[i]).style.height = "auto"; document.getElementById(coverFlow[i]).style.left = "35px"; document.getElementById(coverFlow[i]).style.top = "10px";
 			
