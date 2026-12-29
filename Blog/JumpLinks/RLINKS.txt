@@ -116,3 +116,4 @@ Blog/Reviews/N64POW/r114.html
 Blog/Reviews/Games/OOTNS2/r115.html
 Blog/Reviews/Games/SFNS2/r116.html
 Blog/Reviews/Games/BK4QFK/r117.html
+Blog/Reviews/Games/AIRBOARDER/r118.html
