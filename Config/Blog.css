@@ -308,6 +308,9 @@ a .btn {
 .artificial {
 	background-image: linear-gradient(to bottom, red, red);
 }
+.new {
+	background-image: linear-gradient(to bottom, red, red);
+}
 .microsoft {
 	background-image: linear-gradient(to bottom, green, green);
 }
