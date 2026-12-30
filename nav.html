@@ -159,6 +159,13 @@
 	page-break-inside: avoid;
 	break-inside: avoid;
 }
+.splitfour {
+	column-count: 4;
+	column-gap: 0;
+	-webkit-column-break-inside: avoid;
+	page-break-inside: avoid;
+	break-inside: avoid;
+}
 </style>
 </head>
 <script>
@@ -182,6 +189,7 @@ var testName;
 				<div class="subsubsubnav">
 					<div class="subsubsubnavbtn" title="𝗖𝗟𝗜𝗖𝗞 𝗙𝗢𝗥 𝗥𝗢𝗨𝗡𝗗𝗨𝗣" onclick="$(function(){$('#content-placeholder').load('Blog/Roundup/2026/DECFEATURES.html');}); gototop();">DEC</div>
 						<div class="subsubsubnav-content splitcols">
+							<a onmouseup="reply_click(this.onclick);" onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/FFVIIPort/b459.html');}); gototop();">FFVII N64 Port WIP</a>
 							<a onmouseup="reply_click(this.onclick);" onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/Misc/b458.html');}); gototop();">MK64: Recomp QOL Update</a>
 							<a onmouseup="reply_click(this.onclick);" onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/Misc/b457.html');}); gototop();">ReCollect64 '26 Reminisce</a>
 							<a onmouseup="reply_click(this.onclick);" onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/Tekken3Port/b456.html');}); gototop();">Tekken 3 N64 Port WIP</a>
@@ -194,7 +202,7 @@ var testName;
 							<a onmouseup="reply_click(this.onclick);" onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/NFLBlitz2027/b449.html');}); gototop();">NFL Blitz 2027 Released</a>
 							<a onmouseup="reply_click(this.onclick);" onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/N64DevJam2026/b448.html');}); gototop();">N64DevJam 2026 Announced</a>
 							<a onmouseup="reply_click(this.onclick);" onclick="$(function(){$('#content-placeholder').load('Blog/Features/2026/Zelda64Reprise/b447.html');}); gototop();">Zelda 64: Reprise WIP</a>
-							<!--a>_</a-->
+							<a>_</a>
 						</div>
 					</div>
 				
@@ -1409,7 +1417,7 @@ var testName;
 			
 			<div class="subsubsubnav">
 				<div class="subsubsubnavbtn" title=""><i class="fa-solid fa-laptop-medical"></i> PORT LINKS</div>
-				<div class="subsubsubnav-content splitthree">
+				<div class="subsubsubnav-content splitfour">
 					<a onclick="PCNATIVE.scrollIntoView({behavior: 'auto', block: 'center', inline: 'center'});">PC/NATIVE</a>
 					<a onclick="SWITCH.scrollIntoView({behavior: 'auto', block: 'center', inline: 'center'});">SWITCH</a>
 					<a onclick="WIIU.scrollIntoView({behavior: 'auto', block: 'center', inline: 'center'});">WII U</a>
@@ -1417,6 +1425,7 @@ var testName;
 					<a onclick="N3DS.scrollIntoView({behavior: 'auto', block: 'center', inline: 'center'});">3DS</a>
 					<a onclick="DSI.scrollIntoView({behavior: 'auto', block: 'center', inline: 'center'});">DSi</a>
 					<a onclick="NDS.scrollIntoView({behavior: 'auto', block: 'center', inline: 'center'});">NDS</a>
+					<a onclick="GBA.scrollIntoView({behavior: 'auto', block: 'center', inline: 'center'});">GBA</a>
 					<a onclick="PSVITA.scrollIntoView({behavior: 'auto', block: 'center', inline: 'center'});">PS VITA</a>
 					<a onclick="PSP.scrollIntoView({behavior: 'auto', block: 'center', inline: 'center'});">PSP</a>
 					<a onclick="PSC.scrollIntoView({behavior: 'auto', block: 'center', inline: 'center'});">PSC</a>
@@ -1442,7 +1451,11 @@ var testName;
 					<a onclick="MIYOO.scrollIntoView({behavior: 'auto', block: 'center', inline: 'center'});">MIYOO</a>
 					<a onclick="ZUNE.scrollIntoView({behavior: 'auto', block: 'center', inline: 'center'});">ZUNE</a>
 					<a onclick="ZEEBO.scrollIntoView({behavior: 'auto', block: 'center', inline: 'center'});">ZEEBO</a>
-					<!--a>_</a-->
+					<a>_</a>
+					<a>_</a>
+					<a>_</a>
+					<a>_</a>
+					<a>_</a>
 				</div>
 			</div>
 			
